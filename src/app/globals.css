@@ -1,0 +1,212 @@
+@import "tailwindcss";
+
+/* ------------------------------------------------------------------
+   Canvas International Pre-School — design tokens
+   Lifted verbatim from the Figma/Design-Doc source so the build stays
+   pixel-faithful to the approved Round 1 screens.
+------------------------------------------------------------------- */
+@theme {
+  /* Ink & plum */
+  --color-ink: #3a1b28;
+  --color-ink-soft: #4b3340;
+  --color-plum: #7a2f45;
+  --color-plum-deep: #5e2135;
+  --color-plum-mid: #4b2534;
+  --color-plum-dark: #2c1420;
+
+  /* Warm neutrals — the paper the whole site is printed on */
+  --color-cream: #fdfbf5;
+  --color-sand: #f6efe1;
+  --color-putty: #e9dfcc;
+  --color-shell: #e8e4dc;
+
+  /* Borders & rules */
+  --color-line: #eee6d8;
+  --color-line-warm: #e6dcc9;
+  --color-line-deep: #ddd5c8;
+  --color-line-tan: #d8c3ad;
+
+  /* Muted text */
+  --color-muted: #6f6156;
+  --color-muted-warm: #75624d;
+  --color-body: #5d5049;
+
+  /* Accents — the four developmental strands */
+  --color-peach: #e8a37e;
+  --color-peach-ink: #6d3320;
+  --color-peach-deep: #4a2113;
+  --color-gold: #f6ce6e;
+  --color-gold-soft: #faedc8;
+  --color-gold-line: #efd9a4;
+  --color-gold-wash: #f8f0dd;
+  --color-gold-ink: #5e4715;
+  --color-gold-deep: #6b5424;
+  --color-green: #9ec095;
+  --color-green-ink: #26361f;
+  --color-green-mid: #5c7a54;
+  --color-green-wash: #dfe9dc;
+  --color-blue: #a8c2d8;
+  --color-blue-deep: #98b3ca;
+  --color-blue-ink: #1f3547;
+  --color-blue-mid: #2f4a5e;
+  --color-blue-dark: #20364a;
+  --color-rust: #a85a34;
+
+  /* Type */
+  --font-serif: var(--font-newsreader), Georgia, "Times New Roman", serif;
+  --font-sans: var(--font-work-sans), system-ui, -apple-system, sans-serif;
+  --font-hand: var(--font-caveat), "Comic Sans MS", cursive;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  /* Motion */
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-out-quint: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-in-out-soft: cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* ------------------------------------------------------------------
+   Base
+------------------------------------------------------------------- */
+@layer base {
+  html {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    scroll-behavior: auto; /* Lenis owns scrolling */
+  }
+
+  body {
+    background: var(--color-cream);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    overflow-x: clip;
+  }
+
+  ::selection {
+    background: var(--color-gold);
+    color: var(--color-ink);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-rust);
+    outline-offset: 3px;
+    border-radius: 3px;
+  }
+
+  /* Error field state from the design system: #A8353F border once the user
+     has interacted, message ink #8F2D36 (used by the form components). */
+  input:user-invalid,
+  select:user-invalid,
+  textarea:user-invalid {
+    border-color: #a8353f;
+    border-width: 1.5px;
+  }
+
+  h1,
+  h2,
+  h3 {
+    text-wrap: pretty;
+  }
+}
+
+/* ------------------------------------------------------------------
+   Utilities
+------------------------------------------------------------------- */
+@utility shell {
+  margin-inline: auto;
+  width: 100%;
+  max-width: 1240px;
+  padding-inline: 1.5rem;
+
+  @media (width >= 48rem) {
+    padding-inline: 3.5rem;
+  }
+}
+
+/* Eyebrow label used above almost every section heading */
+@utility eyebrow {
+  font-family: var(--font-sans);
+  font-size: 0.6875rem;
+  font-weight: 500;
+  line-height: 1;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+/* Masks the text of a heading so lines can slide up from behind it */
+@utility line-mask {
+  display: block;
+  overflow: hidden;
+  padding-bottom: 0.08em;
+  margin-bottom: -0.08em;
+}
+
+/* Lenis */
+html.lenis,
+html.lenis body {
+  height: auto;
+}
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+.lenis.lenis-stopped {
+  overflow: hidden;
+}
+
+/* ------------------------------------------------------------------
+   Keyframes carried over from the source document
+------------------------------------------------------------------- */
+@keyframes drawIn {
+  from {
+    stroke-dashoffset: 340;
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+@keyframes marquee {
+  from {
+    transform: translate3d(0, 0, 0);
+  }
+  to {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+.animate-marquee {
+  animation: marquee 46s linear infinite;
+}
+
+@keyframes blink-caret {
+  0%,
+  45% {
+    opacity: 1;
+  }
+  55%,
+  100% {
+    opacity: 0;
+  }
+}
+
+/* Hide scrollbars on the horizontal rails without losing the scroll */
+.no-scrollbar {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+/* ------------------------------------------------------------------
+   Reduced motion — everything degrades to a static, readable page
+------------------------------------------------------------------- */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}
