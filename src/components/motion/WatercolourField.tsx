@@ -113,10 +113,10 @@ const FRAGMENT = /* glsl */ `
     float f3 = field(p, c3, 0.42, 6.1);
     float f4 = field(p, c4, 0.38, 9.4);
 
-    const vec3 PEACH = vec3(0.910, 0.639, 0.494);
-    const vec3 GOLD  = vec3(0.965, 0.808, 0.431);
-    const vec3 GREEN = vec3(0.620, 0.753, 0.584);
-    const vec3 BLUE  = vec3(0.659, 0.761, 0.847);
+    const vec3 PEACH = vec3(1.000, 0.557, 0.769);
+    const vec3 GOLD  = vec3(1.000, 0.898, 0.000);
+    const vec3 GREEN = vec3(0.498, 0.820, 0.769);
+    const vec3 BLUE  = vec3(0.561, 0.718, 0.910);
 
     // Multiply blending — the same compositing the printed venn uses.
     vec3 col = vec3(1.0);

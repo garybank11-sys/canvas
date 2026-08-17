@@ -39,7 +39,7 @@ export default function FinalCTA() {
         />
       </motion.div>
       <div className="absolute inset-0 bg-ink/78" />
-      <div className="absolute inset-0 opacity-55 mix-blend-multiply bg-[repeating-linear-gradient(135deg,#4b2534_0_9px,#442230_9px_18px)]" />
+      <div className="absolute inset-0 opacity-55 mix-blend-multiply bg-[repeating-linear-gradient(135deg,#2a3646_0_9px,#232d3c_9px_18px)]" />
       <div className="absolute inset-0 bg-gradient-to-b from-ink/45 via-transparent to-ink/70" />
 
       <div className="relative mx-auto max-w-[56.25rem] text-center">

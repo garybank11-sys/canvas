@@ -45,7 +45,7 @@ const STEPS: {
   {
     n: "03",
     dot: "bg-green",
-    num: "text-[#4f6f45]",
+    num: "text-[#2f8577]",
     title: "Talk, read & listen",
     body: "Stories, songs, phonics and a great deal of conversation. Children are asked what they think, and then given time to answer — which is rarer, and harder, than it sounds.",
     media: (
@@ -55,7 +55,7 @@ const STEPS: {
   {
     n: "04",
     dot: "bg-blue",
-    num: "text-[#3f6280]",
+    num: "text-[#2c5686]",
     title: "Move & play",
     body: "Running, climbing, balancing, taking turns. Gross motor development and friendship happen in the same twenty minutes, which is efficient of them.",
   },
@@ -96,7 +96,7 @@ export default function DayAtCanvasPage() {
 
       <section className="bg-cream px-6 pt-16 pb-[4.375rem] md:px-14">
         <div className="mx-auto w-full max-w-[77.5rem]">
-          <Reveal as="div" y={14} className="mb-6 eyebrow text-[#75624d]">
+          <Reveal as="div" y={14} className="mb-6 eyebrow text-[#7a8290]">
             A day at Canvas
           </Reveal>
           <SplitHeading

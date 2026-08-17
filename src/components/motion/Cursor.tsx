@@ -48,11 +48,11 @@ export default function Cursor() {
         const scale = hovering ? 1.9 : 1;
         ring.current.style.transform = `translate3d(${trail.x}px, ${trail.y}px, 0) translate(-50%, -50%) scale(${scale})`;
         ring.current.style.backgroundColor = hovering
-          ? "rgba(122, 47, 69, 0.10)"
+          ? "rgba(230,0,126, 0.10)"
           : "transparent";
         ring.current.style.borderColor = hovering
-          ? "rgba(122, 47, 69, 0.55)"
-          : "rgba(122, 47, 69, 0.30)";
+          ? "rgba(230,0,126, 0.55)"
+          : "rgba(230,0,126, 0.30)";
       }
       frame = requestAnimationFrame(render);
     };

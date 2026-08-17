@@ -51,7 +51,7 @@ export default function Gallery() {
       <div className="shell">
         <div className="mb-10 flex flex-wrap items-end gap-8">
           <div className="flex-1 basis-[26rem]">
-            <Reveal as="div" className="mb-5 eyebrow text-[#75624d]">
+            <Reveal as="div" className="mb-5 eyebrow text-[#7a8290]">
               Life at Canvas
             </Reveal>
             <SplitHeading

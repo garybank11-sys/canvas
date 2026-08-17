@@ -2,7 +2,7 @@ import Link from "next/link";
 import type { ReactNode } from "react";
 import Magnetic from "@/components/motion/Magnetic";
 
-type Variant = "primary" | "secondary" | "gold" | "ghost" | "outline-dark";
+type Variant = "primary" | "secondary" | "gold" | "white" | "ghost" | "outline-dark";
 
 const base =
   "relative inline-flex items-center justify-center gap-2 rounded-lg font-sans font-medium " +
@@ -10,10 +10,11 @@ const base =
   "will-change-transform";
 
 const variants: Record<Variant, string> = {
-  primary: "bg-plum text-cream hover:bg-plum-deep shadow-[0_10px_24px_-16px_rgba(58,27,40,0.9)]",
+  primary: "bg-plum text-cream hover:bg-plum-deep shadow-[0_10px_24px_-16px_rgba(38,49,61,0.9)]",
   secondary:
     "bg-cream text-plum border border-line-tan hover:bg-sand hover:border-rust",
-  gold: "bg-gold text-ink hover:bg-cream",
+  gold: "bg-gold text-ink hover:bg-[#f2d900]",
+  white: "bg-cream text-ink hover:bg-white shadow-[0_10px_24px_-18px_rgba(38,49,61,0.5)]",
   ghost: "text-cream border border-cream/35 hover:bg-cream/10",
   "outline-dark": "text-plum border border-line-tan hover:bg-cream hover:border-rust",
 };

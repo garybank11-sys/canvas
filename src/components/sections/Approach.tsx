@@ -14,8 +14,8 @@ const STRANDS = [
     label: "Personal",
     body: "Confidence, independence and a growing sense of self.",
     dot: "bg-peach",
-    fill: "rgba(232,163,126,0.62)",
-    ink: "text-[#6d3320]",
+    fill: "rgba(255,142,196,0.62)",
+    ink: "text-[#8c0049]",
     /* corner placement + the direction it drifts in from */
     pos: "left-[6%] top-[5%]",
     from: { x: -48, y: -48 },
@@ -26,8 +26,8 @@ const STRANDS = [
     label: "Social",
     body: "Friendships, cooperation, communication and belonging.",
     dot: "bg-gold",
-    fill: "rgba(246,206,110,0.66)",
-    ink: "text-[#6b5424]",
+    fill: "rgba(255,229,0,0.66)",
+    ink: "text-[#7a6400]",
     pos: "right-[5%] top-[5%]",
     from: { x: 48, y: -48 },
     align: "items-start justify-end",
@@ -37,8 +37,8 @@ const STRANDS = [
     label: "Emotional",
     body: "Recognising feelings, expressing emotions and developing self-regulation.",
     dot: "bg-green",
-    fill: "rgba(158,192,149,0.62)",
-    ink: "text-[#26361f]",
+    fill: "rgba(127,209,196,0.62)",
+    ink: "text-[#10403a]",
     pos: "left-[6%] bottom-[5%]",
     from: { x: -48, y: 48 },
     align: "items-end justify-start",
@@ -48,8 +48,8 @@ const STRANDS = [
     label: "Development",
     body: "Bringing together physical, communication, language and wider developmental experiences.",
     dot: "bg-blue",
-    fill: "rgba(168,194,216,0.62)",
-    ink: "text-[#2f4a5e]",
+    fill: "rgba(143,183,232,0.62)",
+    ink: "text-[#2c5686]",
     pos: "right-[5%] bottom-[5%]",
     from: { x: 48, y: 48 },
     align: "items-end justify-end",
@@ -64,7 +64,7 @@ export default function Approach() {
     <section id="approach" className="overflow-hidden bg-cream py-24 md:py-28">
       <div className="shell grid items-center gap-14 lg:grid-cols-2 lg:gap-[4.375rem]">
         <div>
-          <Reveal as="div" className="mb-[1.375rem] eyebrow text-[#75624d]">
+          <Reveal as="div" className="mb-[1.375rem] eyebrow text-[#7a8290]">
             Our approach
           </Reveal>
 

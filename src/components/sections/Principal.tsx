@@ -22,7 +22,7 @@ export default function Principal() {
         </div>
 
         <div>
-          <Reveal as="div" className="mb-6 eyebrow text-[#75624d]">
+          <Reveal as="div" className="mb-6 eyebrow text-[#7a8290]">
             A welcome from our principal
           </Reveal>
 

@@ -116,7 +116,7 @@ export default function AboutPage() {
         <Stagger className="grid gap-11 md:grid-cols-3" stagger={0.12}>
           {PILLARS.map((p) => (
             <StaggerItem key={p.label}>
-              <div className="mb-[1.125rem] eyebrow text-[#75624d]">{p.label}</div>
+              <div className="mb-[1.125rem] eyebrow text-[#7a8290]">{p.label}</div>
               <p className="m-0 font-sans text-[1.03rem] leading-[1.72] text-body md:text-[1.09rem]">
                 {p.body}
               </p>

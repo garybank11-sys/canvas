@@ -10,7 +10,7 @@ export default function Contact() {
     <section id="contact" className="bg-cream py-24 md:py-[6.5rem]">
       <div className="shell grid items-center gap-12 lg:grid-cols-[0.85fr_1.15fr] lg:gap-14">
         <div>
-          <Reveal as="div" className="mb-5 eyebrow text-[#75624d]">
+          <Reveal as="div" className="mb-5 eyebrow text-[#7a8290]">
             Find us
           </Reveal>
 

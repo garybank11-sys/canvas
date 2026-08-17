@@ -47,7 +47,7 @@ export default function LazyMap({ className }: { className?: string }) {
           className="absolute inset-0 h-full w-full border-0 grayscale-[25%] contrast-[102%]"
         />
       ) : (
-        <span className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 rounded-[5px] bg-cream/92 px-3.5 py-2.5 text-center font-mono text-[0.69rem] leading-[1.5] tracking-[0.06em] text-[#5f6659] uppercase">
+        <span className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 rounded-[5px] bg-cream/92 px-3.5 py-2.5 text-center font-mono text-[0.69rem] leading-[1.5] tracking-[0.06em] text-[#6b7280] uppercase">
           Embedded map · lazy-loaded
           <br />
           12/249 Chopasni Housing Board
@@ -56,7 +56,7 @@ export default function LazyMap({ className }: { className?: string }) {
 
       <span
         aria-hidden
-        className="pointer-events-none absolute top-[32%] left-1/2 h-4 w-4 -translate-x-1/2 -translate-y-1/2 rounded-full bg-plum shadow-[0_0_0_7px_rgba(122,47,69,0.2)]"
+        className="pointer-events-none absolute top-[32%] left-1/2 h-4 w-4 -translate-x-1/2 -translate-y-1/2 rounded-full bg-plum shadow-[0_0_0_7px_rgba(230,0,126,0.2)]"
       />
     </div>
   );

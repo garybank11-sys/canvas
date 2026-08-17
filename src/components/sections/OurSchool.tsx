@@ -40,14 +40,14 @@ export default function OurSchool() {
             whileInView={{ scale: 1, rotate: -9, opacity: 1 }}
             viewport={{ once: true, margin: "0px 0px -12% 0px" }}
             transition={{ type: "spring", stiffness: 180, damping: 12, delay: 0.55 }}
-            className="absolute -right-2 top-3 flex h-[5.125rem] w-[5.125rem] items-center justify-center rounded-full bg-green-wash font-hand text-[1.6rem] font-medium text-[#5c7a54]"
+            className="absolute -right-2 top-3 flex h-[5.125rem] w-[5.125rem] items-center justify-center rounded-full bg-green-wash font-hand text-[1.6rem] font-medium text-[#2f8577]"
           >
             hello!
           </motion.div>
         </div>
 
         <div>
-          <Reveal as="div" className="mb-[1.375rem] eyebrow text-[#75624d]">
+          <Reveal as="div" className="mb-[1.375rem] eyebrow text-[#7a8290]">
             Our school
           </Reveal>
 

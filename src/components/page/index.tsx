@@ -29,7 +29,7 @@ export function Breadcrumbs({
   };
 
   return (
-    <div className="border-b border-line bg-sand px-6 pt-[6.5rem] pb-5 md:px-14">
+    <div className="border-b border-line bg-sand px-6 pt-[7.5rem] pb-5 md:px-14">
       <script
         type="application/ld+json"
         // Static trail defined per page — no user input reaches this string.
@@ -63,13 +63,15 @@ export function Breadcrumbs({
 /* ------------------------------------------------------------------ */
 
 const TONES = {
-  light: { bg: "bg-cream", eyebrow: "text-[#75624d]", title: "text-ink", body: "text-body" },
-  sand: { bg: "bg-sand", eyebrow: "text-[#75624d]", title: "text-ink", body: "text-body" },
+  light: { bg: "bg-cream", eyebrow: "text-[#7a8290]", title: "text-ink", body: "text-body" },
+  sand: { bg: "bg-sand", eyebrow: "text-[#7a8290]", title: "text-ink", body: "text-body" },
   plum: { bg: "bg-plum", eyebrow: "text-gold", title: "text-cream", body: "text-cream/82" },
   ink: { bg: "bg-ink", eyebrow: "text-gold", title: "text-cream", body: "text-cream/82" },
-  green: { bg: "bg-green", eyebrow: "text-green-ink", title: "text-[#1e2b18]", body: "text-green-ink" },
-  peach: { bg: "bg-peach", eyebrow: "text-peach-ink", title: "text-peach-deep", body: "text-peach-ink" },
-  blue: { bg: "bg-blue", eyebrow: "text-blue-dark", title: "text-blue-ink", body: "text-blue-dark" },
+  /* Rebrand: hero bands stay within yellow / magenta / ink / cream, so the
+     old accent-ground keys remap rather than forcing edits on every page. */
+  green: { bg: "bg-gold", eyebrow: "text-gold-deep", title: "text-ink", body: "text-ink-soft" },
+  peach: { bg: "bg-gold", eyebrow: "text-gold-deep", title: "text-ink", body: "text-ink-soft" },
+  blue: { bg: "bg-plum", eyebrow: "text-gold", title: "text-cream", body: "text-cream/85" },
 } as const;
 
 export type HeroTone = keyof typeof TONES;
@@ -99,7 +101,7 @@ export function PageHero({
         <div
           aria-hidden
           className={`pointer-events-none absolute -top-[8.75rem] -right-[7.5rem] h-[28.75rem] w-[28.75rem] rounded-full ${
-            disc === "dark" ? "bg-[#6a2a3d]" : "bg-[#efe4cd]"
+            disc === "dark" ? "bg-[#c30069]" : "bg-[#fdf6e3]"
           }`}
         />
       )}
@@ -193,7 +195,7 @@ export function ToConfirm({ children }: { children: ReactNode }) {
 const BAND_TONES = {
   plum: { bg: "bg-plum", title: "text-cream" },
   sand: { bg: "bg-sand", title: "text-ink" },
-  blue: { bg: "bg-blue", title: "text-blue-ink" },
+  blue: { bg: "bg-gold", title: "text-ink" },
   ink: { bg: "bg-ink", title: "text-cream" },
 } as const;
 

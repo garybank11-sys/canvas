@@ -38,7 +38,7 @@ const STEPS: {
     body: "Stories, phonics and conversation build early communication.",
     photo: "hp-11",
     rule: "bg-green",
-    ink: "text-[#4f6f45]",
+    ink: "text-[#2f8577]",
   },
   {
     n: "04",
@@ -46,7 +46,7 @@ const STEPS: {
     body: "Physical experiences develop coordination, confidence and friendships.",
     photo: "hp-12",
     rule: "bg-blue",
-    ink: "text-[#3f6280]",
+    ink: "text-[#2c5686]",
   },
   {
     n: "05",
@@ -147,7 +147,7 @@ export default function DayAtCanvas() {
 
   const header = (
     <div className="shell mb-[2.875rem]">
-      <Reveal as="div" className="mb-5 eyebrow text-[#75624d]">
+      <Reveal as="div" className="mb-5 eyebrow text-[#7a8290]">
         A day at Canvas
       </Reveal>
       <div className="flex flex-wrap items-end gap-8">

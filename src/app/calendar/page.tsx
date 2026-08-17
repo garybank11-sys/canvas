@@ -77,7 +77,7 @@ export default function CalendarPage() {
       <section className="bg-cream px-6 pt-16 pb-10 md:px-14">
         <div className="mx-auto flex w-full max-w-[77.5rem] flex-wrap items-end gap-7">
           <div className="flex-1 basis-[26rem]">
-            <Reveal as="div" y={14} className="mb-[1.375rem] eyebrow text-[#75624d]">
+            <Reveal as="div" y={14} className="mb-[1.375rem] eyebrow text-[#7a8290]">
               School calendar
             </Reveal>
             <SplitHeading
@@ -148,7 +148,7 @@ export default function CalendarPage() {
                         cell.today
                           ? "font-medium text-plum"
                           : cell.muted
-                            ? "text-[#a89a89]"
+                            ? "text-[#a3a9b0]"
                             : cell.weekend
                               ? "text-muted"
                               : "text-ink"

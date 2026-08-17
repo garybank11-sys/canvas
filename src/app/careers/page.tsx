@@ -25,7 +25,7 @@ export default function CareersPage() {
             </Reveal>
             <SplitHeading
               lines={["Work where the first", "five years happen."]}
-              className="mb-[1.625rem] max-w-[20ch] font-serif text-[clamp(2.1rem,4.2vw,3.75rem)] leading-[1.06] font-light tracking-[-0.026em] text-[#1e2b18]"
+              className="mb-[1.625rem] max-w-[20ch] font-serif text-[clamp(2.1rem,4.2vw,3.75rem)] leading-[1.06] font-light tracking-[-0.026em] text-[#10403a]"
             />
             <Reveal delay={0.14}>
               <p className="m-0 max-w-[52ch] font-sans text-[1.06rem] leading-[1.66] text-green-ink md:text-[1.19rem]">

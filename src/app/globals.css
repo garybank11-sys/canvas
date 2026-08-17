@@ -2,55 +2,72 @@
 
 /* ------------------------------------------------------------------
    Canvas International Pre-School — design tokens
-   Lifted verbatim from the Figma/Design-Doc source so the build stays
-   pixel-faithful to the approved Round 1 screens.
+
+   REBRANDED 2026-08-16 to the magenta / yellow / navy identity.
+   Only the colour VALUES changed — token names, layout, spacing and
+   type are untouched, so every existing utility (bg-plum, text-gold,
+   border-line-tan …) keeps working. The names are historical:
+
+     plum   ->  brand magenta   #e6007e
+     rust   ->  magenta hover   #ff4da6
+     ink    ->  navy            #26313d
+     gold   ->  brand yellow    #ffe500
+     cream  ->  off-white       #fffdf7
+     peach / green / blue  retuned to pink / teal / blue so the four
+                           developmental strands stay distinguishable
+                           within the new two-colour palette.
+
+   Status reds (#a8353f border, #8f2d36 text) are deliberately NOT
+   rebranded — they signal a functional state, not brand identity.
 ------------------------------------------------------------------- */
 @theme {
-  /* Ink & plum */
-  --color-ink: #3a1b28;
-  --color-ink-soft: #4b3340;
-  --color-plum: #7a2f45;
-  --color-plum-deep: #5e2135;
-  --color-plum-mid: #4b2534;
-  --color-plum-dark: #2c1420;
+  /* Navy & magenta (token names kept for compatibility) */
+  --color-ink: #26313d;
+  --color-ink-soft: #44505e;
+  --color-plum: #e6007e;
+  --color-plum-deep: #c30069;
+  --color-plum-mid: #a30057;
+  /* deepest ground — footer + mobile menu overlay. Navy in the new
+     identity (the reference puts the footer on navy, not magenta). */
+  --color-plum-dark: #212c38;
 
   /* Warm neutrals — the paper the whole site is printed on */
-  --color-cream: #fdfbf5;
-  --color-sand: #f6efe1;
-  --color-putty: #e9dfcc;
-  --color-shell: #e8e4dc;
+  --color-cream: #fffdf7;
+  --color-sand: #fdf6e3;
+  --color-putty: #e5e2da;
+  --color-shell: #efece4;
 
   /* Borders & rules */
-  --color-line: #eee6d8;
-  --color-line-warm: #e6dcc9;
-  --color-line-deep: #ddd5c8;
-  --color-line-tan: #d8c3ad;
+  --color-line: #ece9e0;
+  --color-line-warm: #e2ded4;
+  --color-line-deep: #d8d4c9;
+  --color-line-tan: #cfcabd;
 
   /* Muted text */
-  --color-muted: #6f6156;
-  --color-muted-warm: #75624d;
-  --color-body: #5d5049;
+  --color-muted: #6b7280;
+  --color-muted-warm: #7a8290;
+  --color-body: #4a5561;
 
   /* Accents — the four developmental strands */
-  --color-peach: #e8a37e;
-  --color-peach-ink: #6d3320;
-  --color-peach-deep: #4a2113;
-  --color-gold: #f6ce6e;
-  --color-gold-soft: #faedc8;
-  --color-gold-line: #efd9a4;
-  --color-gold-wash: #f8f0dd;
-  --color-gold-ink: #5e4715;
-  --color-gold-deep: #6b5424;
-  --color-green: #9ec095;
-  --color-green-ink: #26361f;
-  --color-green-mid: #5c7a54;
-  --color-green-wash: #dfe9dc;
-  --color-blue: #a8c2d8;
-  --color-blue-deep: #98b3ca;
-  --color-blue-ink: #1f3547;
-  --color-blue-mid: #2f4a5e;
-  --color-blue-dark: #20364a;
-  --color-rust: #a85a34;
+  --color-peach: #ff8ec4;
+  --color-peach-ink: #8c0049;
+  --color-peach-deep: #6b0039;
+  --color-gold: #ffe500;
+  --color-gold-soft: #fff8cc;
+  --color-gold-line: #ffd900;
+  --color-gold-wash: #fffbe0;
+  --color-gold-ink: #5c4a00;
+  --color-gold-deep: #7a6400;
+  --color-green: #7fd1c4;
+  --color-green-ink: #10403a;
+  --color-green-mid: #2f8577;
+  --color-green-wash: #dff2ee;
+  --color-blue: #8fb7e8;
+  --color-blue-deep: #7aa6dd;
+  --color-blue-ink: #16304f;
+  --color-blue-mid: #2c5686;
+  --color-blue-dark: #16304f;
+  --color-rust: #ff4da6;
 
   /* Type */
   --font-serif: var(--font-newsreader), Georgia, "Times New Roman", serif;

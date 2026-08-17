@@ -82,16 +82,16 @@ export default function FacilitiesPage() {
         </div>
       </section>
 
-      <Section bg="bg-blue" className="md:py-20">
-        <Reveal as="div" className="mb-6 eyebrow text-blue-dark">
+      <Section bg="bg-plum" className="md:py-20">
+        <Reveal as="div" className="mb-6 eyebrow text-gold">
           Experiences &amp; services
         </Reveal>
         <SplitHeading
           lines={["What the school provides", "beyond the rooms."]}
-          className="mb-4 max-w-[22ch] font-serif text-[clamp(1.8rem,3.4vw,2.75rem)] leading-[1.1] font-light tracking-[-0.02em] text-blue-ink"
+          className="mb-4 max-w-[22ch] font-serif text-[clamp(1.8rem,3.4vw,2.75rem)] leading-[1.1] font-light tracking-[-0.02em] text-cream"
         />
         <Reveal delay={0.1}>
-          <p className="mb-10 max-w-[60ch] font-sans text-[1.03rem] leading-[1.7] text-blue-dark">
+          <p className="mb-10 max-w-[60ch] font-sans text-[1.03rem] leading-[1.7] text-cream/80">
             These used to sit on the facilities page as though a phonics lesson were
             a piece of furniture. They belong here, or on Learning.
           </p>

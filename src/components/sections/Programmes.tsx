@@ -27,7 +27,7 @@ export default function Programmes() {
       <div className="shell">
         <div className="mb-[2.875rem] flex flex-wrap items-end gap-8">
           <div className="flex-1 basis-[30rem]">
-            <Reveal as="div" className="mb-5 eyebrow text-[#75624d]">
+            <Reveal as="div" className="mb-5 eyebrow text-[#7a8290]">
               Programmes
             </Reveal>
             <SplitHeading

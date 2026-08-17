@@ -46,13 +46,13 @@ const WAYS = [
     looks: "phonics sessions, retelling a story, spotting the first sound in your own name.",
   },
   {
-    dot: "bg-[#c9a2b0]",
+    dot: "bg-[#ffb3dd]",
     title: "Creative expression",
     body: "Art, music, movement and imaginative play. Different children reach for different materials to say the same thing, and all of those routes count.",
     looks: "painting, dancing, dressing up, making something nobody asked for.",
   },
   {
-    dot: "bg-[#c9c095]",
+    dot: "bg-[#ffef7a]",
     title: "Understanding the world",
     body: "Noticing, questioning and going to look. Annual field trips take children out of the classroom to meet the things they have been hearing about.",
     looks: "field trips, festivals and celebrations, wondering aloud why something happened.",
@@ -85,7 +85,7 @@ export default function ApproachPage() {
 
       <section className="bg-sand px-6 pt-16 pb-[4.75rem] md:px-14">
         <div className="mx-auto w-full max-w-[77.5rem]">
-          <Reveal as="div" y={14} className="mb-6 eyebrow text-[#75624d]">
+          <Reveal as="div" y={14} className="mb-6 eyebrow text-[#7a8290]">
             Our approach
           </Reveal>
           <SplitHeading

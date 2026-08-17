@@ -36,7 +36,7 @@ export default function Principles() {
               whileInView={{ scaleX: 1 }}
               viewport={{ once: true, margin: "0px 0px -10% 0px" }}
               transition={{ duration: 0.85, delay: i * 0.1, ease: EASE }}
-              className="block h-0.5 origin-left bg-gold/50"
+              className="block h-0.5 origin-left bg-gold"
             />
             <motion.div
               initial={{ opacity: 0, y: 18 }}

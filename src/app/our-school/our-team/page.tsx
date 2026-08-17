@@ -23,7 +23,7 @@ export default function OurTeamPage() {
       <section className="bg-sand px-6 py-16 md:px-14 md:py-20">
         <div className="mx-auto grid w-full max-w-[77.5rem] items-center gap-12 lg:grid-cols-[1.1fr_0.9fr] lg:gap-14">
           <div>
-            <Reveal as="div" className="mb-[1.625rem] eyebrow text-[#75624d]">
+            <Reveal as="div" className="mb-[1.625rem] eyebrow text-[#7a8290]">
               Our team
             </Reveal>
             <SplitHeading
@@ -48,7 +48,7 @@ export default function OurTeamPage() {
       </section>
 
       <Section className="md:py-[5.5rem]">
-        <Reveal as="div" className="mb-[1.625rem] eyebrow text-[#75624d]">
+        <Reveal as="div" className="mb-[1.625rem] eyebrow text-[#7a8290]">
           Leadership
         </Reveal>
         <div className="grid items-start gap-11 border-b border-line-warm pb-12 md:grid-cols-[0.4fr_1.6fr]">
@@ -63,7 +63,7 @@ export default function OurTeamPage() {
               <h2 className="mb-1.5 font-serif text-[1.7rem] leading-[1.15] text-ink md:text-[2.125rem]">
                 Khushboo Gupta
               </h2>
-              <div className="mb-[1.375rem] font-sans text-[0.875rem] font-medium tracking-[0.08em] text-[#75624d] uppercase">
+              <div className="mb-[1.375rem] font-sans text-[0.875rem] font-medium tracking-[0.08em] text-[#7a8290] uppercase">
                 Principal
               </div>
             </Reveal>
@@ -94,7 +94,7 @@ export default function OurTeamPage() {
         </div>
 
         <div className="pt-11">
-          <Reveal as="div" className="mb-[1.625rem] eyebrow text-[#75624d]">
+          <Reveal as="div" className="mb-[1.625rem] eyebrow text-[#7a8290]">
             Teaching &amp; support team
           </Reveal>
           <Stagger className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4" stagger={0.08}>
@@ -103,7 +103,7 @@ export default function OurTeamPage() {
                 <RevealImage id={photo} parallax={4} className="aspect-square w-full bg-putty" sizes="(max-width: 640px) 92vw, 23vw" />
                 <div className="px-[1.375rem] pt-5 pb-6">
                   <h3 className="mb-1 font-serif text-[1.31rem] leading-[1.2] text-ink">Name</h3>
-                  <div className="mb-3 font-sans text-[0.78rem] font-medium tracking-[0.08em] text-[#75624d] uppercase">
+                  <div className="mb-3 font-sans text-[0.78rem] font-medium tracking-[0.08em] text-[#7a8290] uppercase">
                     Role
                   </div>
                   <p className="m-0 font-sans text-[0.875rem] leading-[1.6] text-body">

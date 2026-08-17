@@ -53,15 +53,15 @@ export default function Testimonials() {
   const others = VOICES.filter((_, i) => i !== index);
 
   return (
-    <section className="bg-blue py-24 md:py-[6.5rem]">
+    <section className="bg-gold py-24 md:py-[6.5rem]">
       <div className="shell">
-        <Reveal as="div" className="mb-5 eyebrow text-blue-mid">
+        <Reveal as="div" className="mb-5 eyebrow text-gold-deep">
           Parent voices
         </Reveal>
 
         <SplitHeading
           lines={["What families tell us."]}
-          className="mb-11 max-w-[20ch] font-serif text-[clamp(2rem,4vw,3rem)] leading-[1.1] font-light tracking-[-0.02em] text-blue-ink"
+          className="mb-11 max-w-[20ch] font-serif text-[clamp(2rem,4vw,3rem)] leading-[1.1] font-light tracking-[-0.02em] text-ink"
         />
 
         <div className="grid items-stretch gap-6 lg:grid-cols-[1.35fr_0.65fr]">
@@ -109,7 +109,7 @@ export default function Testimonials() {
                       <span
                         key={i}
                         className={`block h-1.5 w-1.5 rounded-full transition-colors duration-400 ${
-                          i === index ? "bg-blue-ink" : "bg-blue-ink/30"
+                          i === index ? "bg-ink" : "bg-ink/25"
                         }`}
                       />
                     ))}
@@ -118,7 +118,7 @@ export default function Testimonials() {
                     type="button"
                     onClick={() => go(-1)}
                     aria-label="Previous testimonial"
-                    className="flex h-[2.375rem] w-[2.375rem] items-center justify-center rounded-full border border-[#ded2bd] text-muted transition-colors duration-300 hover:border-plum hover:text-plum"
+                    className="flex h-[2.375rem] w-[2.375rem] items-center justify-center rounded-full border border-[#d8d4c9] text-muted transition-colors duration-300 hover:border-plum hover:text-plum"
                   >
                     ←
                   </button>
@@ -139,7 +139,7 @@ export default function Testimonials() {
             <RevealImage
               id="hp-21"
               parallax={7}
-              className="h-full min-h-[16rem] w-full rounded-[1.125rem] bg-blue-deep"
+              className="h-full min-h-[16rem] w-full rounded-[1.125rem] bg-putty"
               sizes="(max-width: 1024px) 92vw, 30vw"
             />
           </Reveal>
@@ -155,12 +155,12 @@ export default function Testimonials() {
                 animate={{ opacity: 1, y: 0 }}
                 exit={{ opacity: 0, y: -10 }}
                 transition={{ duration: 0.45, ease: EASE }}
-                className="rounded-xl bg-cream/55 px-6 py-[1.375rem]"
+                className="rounded-xl bg-cream/80 px-6 py-[1.375rem]"
               >
-                <p className="mb-3.5 font-sans text-[0.94rem] leading-[1.62] text-[#22394b]">
+                <p className="mb-3.5 font-sans text-[0.94rem] leading-[1.62] text-[#16304f]">
                   “{v.quote}”
                 </p>
-                <footer className="font-sans text-[0.845rem] leading-none font-medium text-blue-ink">
+                <footer className="font-sans text-[0.845rem] leading-none font-medium text-ink">
                   {v.name}
                 </footer>
               </motion.blockquote>
@@ -169,7 +169,7 @@ export default function Testimonials() {
         </div>
 
         <Reveal delay={0.1}>
-          <p className="mt-[1.375rem] font-sans text-[0.845rem] leading-[1.6] text-blue-mid">
+          <p className="mt-[1.375rem] font-sans text-[0.845rem] leading-[1.6] text-gold-deep">
             All five quotes are the school&apos;s existing testimonials, unedited.
             Child stage and photographs to be added only where a family gives
             permission.

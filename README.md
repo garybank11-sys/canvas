@@ -75,6 +75,18 @@ npm run dev              # develop
 npm run build && npm start   # production
 ```
 
+## Brand
+
+Rebranded (Aug 2026) to the magenta / yellow / navy identity from the
+reference comp: brand magenta `#e6007e`, brand yellow `#ffe500`, navy ink
+`#26313d` on warm ivory. Token *names* in `globals.css` are the original
+Round 1 vocabulary (`plum` = magenta, `gold` = yellow, `plum-dark` = navy).
+Graphic language: yellow header with zigzag tooth edge (`ui/Zigzag.tsx`),
+handwritten Caveat wordmark, marker-highlight hero headline, sticky-note
+principal card, white step cards on the yellow admissions band. Section
+grounds stay within yellow / magenta / ink / cream; the four PSED strand
+accents (pink / yellow / teal / blue) appear only as small data colours.
+
 ## Stack
 
 - **Next.js 15** (App Router, static prerender) + **React 19** + **TypeScript**

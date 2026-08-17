@@ -51,8 +51,8 @@ const FOCUS = [
 const DAY = [
   { n: "01", ink: "text-rust", title: "Arrive" },
   { n: "02", ink: "text-gold-deep", title: "Explore" },
-  { n: "03", ink: "text-[#4f6f45]", title: "Talk & read" },
-  { n: "04", ink: "text-[#3f6280]", title: "Move" },
+  { n: "03", ink: "text-[#2f8577]", title: "Talk & read" },
+  { n: "04", ink: "text-[#2c5686]", title: "Move" },
   { n: "05", ink: "text-rust", title: "Create" },
   { n: "06", ink: "text-plum", title: "Reflect" },
 ];
@@ -132,7 +132,7 @@ export default async function ProgrammePage({
           </div>
 
           <div>
-            <Reveal as="div" className="mb-[1.375rem] font-sans text-[0.94rem] font-medium tracking-[0.06em] text-[#75624d] uppercase">
+            <Reveal as="div" className="mb-[1.375rem] font-sans text-[0.94rem] font-medium tracking-[0.06em] text-[#7a8290] uppercase">
               What we focus on
             </Reveal>
             <Stagger className="grid gap-0.5 overflow-hidden rounded-[0.875rem] border border-line-warm bg-line-warm sm:grid-cols-2" stagger={0.06}>

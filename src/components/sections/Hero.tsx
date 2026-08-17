@@ -42,7 +42,7 @@ export default function Hero() {
             initial={reduced ? {} : { opacity: 0, y: 14 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8, ease: EASE }}
-            className="mb-6 flex items-center gap-2.5 eyebrow text-[#75624d]"
+            className="mb-6 flex items-center gap-2.5 eyebrow text-[#7a8290]"
           >
             <motion.span
               initial={reduced ? {} : { scaleX: 0 }}
@@ -57,29 +57,18 @@ export default function Hero() {
             <SplitWords delay={0.12}>A joyful beginning</SplitWords>
             <br />
             <SplitWords delay={0.28}>for</SplitWords>{" "}
-            <span className="relative inline-block">
-              <SplitWords delay={0.36}>curious</SplitWords>
-              {/* The hand-drawn keeper stroke, drawn on rather than faded in */}
-              <svg
-                viewBox="0 0 300 22"
-                preserveAspectRatio="none"
+            <span className="relative inline">
+              {/* The marker highlight sweeps on after the words land */}
+              <motion.span
                 aria-hidden
-                className="pointer-events-none absolute -right-1 -bottom-0.5 -left-1 h-4 w-[calc(100%_+_8px)] overflow-visible"
-              >
-                <motion.path
-                  d="M4 14 C 70 4, 150 20, 296 8"
-                  fill="none"
-                  stroke="#f6ce6e"
-                  strokeWidth={9}
-                  strokeLinecap="round"
-                  initial={reduced ? { pathLength: 1 } : { pathLength: 0 }}
-                  animate={{ pathLength: 1 }}
-                  transition={{ duration: 1.25, delay: 0.75, ease: EASE }}
-                />
-              </svg>
-            </span>{" "}
-            <span className="relative z-1">
-              <SplitWords delay={0.46}>little minds.</SplitWords>
+                initial={reduced ? { scaleX: 1 } : { scaleX: 0 }}
+                animate={{ scaleX: 1 }}
+                transition={{ duration: 0.9, delay: 0.85, ease: EASE }}
+                className="absolute inset-x-[-0.18em] top-[0.04em] -bottom-[0.02em] origin-left rounded-[6px] bg-gold [box-decoration-break:clone]"
+              />
+              <span className="relative">
+                <SplitWords delay={0.4}>curious little minds.</SplitWords>
+              </span>
             </span>
           </h1>
 
@@ -103,7 +92,7 @@ export default function Hero() {
             <Button href="/admissions#visit" variant="primary" size="lg" magnetic className="w-full sm:w-auto">
               Book a School Visit
             </Button>
-            <Button href="#learning" variant="secondary" size="lg" magnetic className="w-full sm:w-auto">
+            <Button href="#learning" variant="gold" size="lg" magnetic className="w-full sm:w-auto">
               Explore How We Learn
             </Button>
           </motion.div>
@@ -132,10 +121,12 @@ export default function Hero() {
             initial={reduced ? {} : { opacity: 0, y: 14, scale: 0.96 }}
             animate={{ opacity: 1, y: 0, scale: 1 }}
             transition={{ duration: 0.85, delay: 1.05, ease: EASE }}
-            className="absolute bottom-[3.25rem] -left-3 rounded-xl border border-[#eee0c9] bg-cream px-5 py-4 shadow-[0_14px_30px_-18px_rgba(58,27,40,0.35)] md:-left-[2.125rem]"
+            className="absolute bottom-[3.25rem] -left-3 -rotate-3 rounded-md bg-gold px-5 py-3.5 shadow-[0_14px_30px_-16px_rgba(38,49,61,0.45)] md:-left-[2.125rem]"
           >
-            <div className="mb-[7px] eyebrow text-[#75624d]">Principal</div>
-            <div className="font-serif text-[1.06rem] leading-tight text-ink">
+            <div className="mb-1 font-sans text-[0.6rem] leading-none font-semibold tracking-[0.18em] text-ink uppercase">
+              Principal
+            </div>
+            <div className="font-hand text-[1.6rem] leading-[0.95] font-semibold text-plum">
               Khushboo Gupta
             </div>
           </motion.div>

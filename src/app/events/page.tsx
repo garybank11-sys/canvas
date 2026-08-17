@@ -21,7 +21,7 @@ export default function EventsPage() {
 
       <section className="bg-cream px-6 pt-16 pb-10 md:px-14">
         <div className="mx-auto w-full max-w-[77.5rem]">
-          <Reveal as="div" y={14} className="mb-6 eyebrow text-[#75624d]">
+          <Reveal as="div" y={14} className="mb-6 eyebrow text-[#7a8290]">
             Events
           </Reveal>
           <SplitHeading
@@ -37,7 +37,7 @@ export default function EventsPage() {
                 className={`cursor-pointer rounded-full px-[1.125rem] py-3 font-sans text-[0.875rem] leading-none font-medium transition-colors ${
                   i === 0
                     ? "border border-plum bg-plum text-cream"
-                    : "border border-line-tan bg-cream text-[#4b3340] hover:border-rust hover:bg-sand"
+                    : "border border-line-tan bg-cream text-[#44505e] hover:border-rust hover:bg-sand"
                 }`}
               >
                 {f}

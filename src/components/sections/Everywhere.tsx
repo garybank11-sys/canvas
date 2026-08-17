@@ -58,7 +58,7 @@ export default function Everywhere() {
               fill
               sizes="(max-width: 768px) 92vw, 46vw"
             />
-            <div className="pointer-events-none relative z-1 self-start rounded-[0.625rem] bg-[rgba(38,13,22,0.82)] px-5 py-[1.125rem] backdrop-blur-[2px]">
+            <div className="pointer-events-none relative z-1 self-start rounded-[0.625rem] bg-[rgba(20,26,33,0.82)] px-5 py-[1.125rem] backdrop-blur-[2px]">
               <h3 className="mb-2.5 font-serif text-[1.4rem] leading-[1.15] text-cream md:text-[1.875rem]">
                 Phonics
               </h3>

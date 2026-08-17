@@ -20,7 +20,7 @@ export default function ContactPage() {
 
       <section className="bg-sand px-6 pt-16 pb-[4.75rem] md:px-14">
         <div className="mx-auto w-full max-w-[77.5rem]">
-          <Reveal as="div" y={14} className="mb-6 eyebrow text-[#75624d]">
+          <Reveal as="div" y={14} className="mb-6 eyebrow text-[#7a8290]">
             Contact
           </Reveal>
           <SplitHeading
@@ -29,7 +29,7 @@ export default function ContactPage() {
           />
           <Stagger className="grid gap-0.5 overflow-hidden rounded-[0.875rem] border border-line-warm bg-line-warm md:grid-cols-3" stagger={0.09}>
             <StaggerItem className="bg-cream px-8 py-[1.875rem]">
-              <div className="mb-3.5 eyebrow text-[#75624d]">Visit</div>
+              <div className="mb-3.5 eyebrow text-[#7a8290]">Visit</div>
               <address className="m-0 font-sans text-[1.03rem] leading-[1.7] not-italic text-ink">
                 Canvas International Pre-School
                 <br />
@@ -41,7 +41,7 @@ export default function ContactPage() {
               </address>
             </StaggerItem>
             <StaggerItem className="bg-cream px-8 py-[1.875rem]">
-              <div className="mb-3.5 eyebrow text-[#75624d]">Talk</div>
+              <div className="mb-3.5 eyebrow text-[#7a8290]">Talk</div>
               <div className="grid gap-3">
                 <a href="tel:+917737665414" className="font-sans text-[1.19rem] leading-[1.3] font-medium text-plum">
                   +91 77376 65414
@@ -60,7 +60,7 @@ export default function ContactPage() {
               </div>
             </StaggerItem>
             <StaggerItem className="bg-cream px-8 py-[1.875rem]">
-              <div className="mb-3.5 eyebrow text-[#75624d]">Follow</div>
+              <div className="mb-3.5 eyebrow text-[#7a8290]">Follow</div>
               <div className="grid justify-items-start gap-3">
                 <a
                   href="https://www.instagram.com/canvas_chb_official/"

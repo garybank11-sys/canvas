@@ -19,8 +19,8 @@ export const metadata: Metadata = {
 const STEPS = [
   { rule: "border-peach", n: "01", ink: "text-rust", title: "Discover Canvas", body: "Explore our philosophy, learning approach and school life." },
   { rule: "border-gold", n: "02", ink: "text-gold-deep", title: "Arrange a visit", body: "Request a convenient date. Tours run throughout the year." },
-  { rule: "border-green", n: "03", ink: "text-[#4f6f45]", title: "Meet the team", body: "Discuss your child's needs and learn more about the programme." },
-  { rule: "border-blue", n: "04", ink: "text-[#3f6280]", title: "Apply", body: "Complete the admission process. Documentation list to be confirmed by the school." },
+  { rule: "border-green", n: "03", ink: "text-[#2f8577]", title: "Meet the team", body: "Discuss your child's needs and learn more about the programme." },
+  { rule: "border-blue", n: "04", ink: "text-[#2c5686]", title: "Apply", body: "Complete the admission process. Documentation list to be confirmed by the school." },
   { rule: "border-plum", n: "05", ink: "text-plum", title: "Prepare for the first day", body: "Settling-in guidance once enrolment is confirmed." },
 ];
 
@@ -82,11 +82,11 @@ export default function AdmissionsPage() {
       <section className="relative overflow-hidden bg-sand px-6 py-16 md:px-14 md:py-[5.25rem]">
         <div
           aria-hidden
-          className="pointer-events-none absolute -bottom-[12.5rem] -left-[10rem] h-[30rem] w-[30rem] rounded-full bg-[#efe4cd]"
+          className="pointer-events-none absolute -bottom-[12.5rem] -left-[10rem] h-[30rem] w-[30rem] rounded-full bg-[#fdf6e3]"
         />
         <div className="relative mx-auto grid w-full max-w-[77.5rem] items-center gap-12 lg:grid-cols-[1.1fr_0.9fr] lg:gap-14">
           <div>
-            <Reveal as="div" className="mb-6 eyebrow text-[#75624d]">
+            <Reveal as="div" className="mb-6 eyebrow text-[#7a8290]">
               Admissions
             </Reveal>
             <SplitHeading
@@ -155,7 +155,7 @@ export default function AdmissionsPage() {
         <Reveal className="mx-auto w-full max-w-[65rem] rounded-[1.125rem] border border-line-warm bg-cream px-8 py-10 md:px-[3.25rem] md:py-12">
           <div className="grid items-center gap-10 md:grid-cols-2 md:gap-12">
             <div>
-              <div className="mb-[1.125rem] eyebrow text-[#75624d]">Age guidance</div>
+              <div className="mb-[1.125rem] eyebrow text-[#7a8290]">Age guidance</div>
               <h2 className="mb-[1.125rem] font-serif text-[1.75rem] leading-[1.12] font-light tracking-[-0.02em] text-ink md:text-[2.5rem]">
                 Where might my child begin?
               </h2>

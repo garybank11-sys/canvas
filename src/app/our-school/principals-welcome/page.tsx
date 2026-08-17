@@ -49,7 +49,7 @@ export default function PrincipalsWelcomePage() {
           </div>
 
           <div>
-            <Reveal as="div" className="mb-[1.625rem] eyebrow text-[#75624d]">
+            <Reveal as="div" className="mb-[1.625rem] eyebrow text-[#7a8290]">
               A welcome from our principal
             </Reveal>
             <SplitHeading
