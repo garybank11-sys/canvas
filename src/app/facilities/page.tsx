@@ -52,7 +52,7 @@ export default function FacilitiesPage() {
         className="pt-16 md:pb-16"
       />
 
-      <section className="bg-cream px-6 pb-20 md:px-14">
+      <section className="bg-cream px-6 pb-12 md:px-14">
         <div className="mx-auto w-full max-w-[77.5rem]">
           <div className="grid auto-rows-[11.25rem] grid-cols-1 gap-4 md:grid-cols-6">
             {TILES.map((t, i) => (
@@ -82,8 +82,8 @@ export default function FacilitiesPage() {
         </div>
       </section>
 
-      <Section bg="bg-plum" className="md:py-20">
-        <Reveal as="div" className="mb-6 eyebrow text-gold">
+      <Section bg="bg-plum">
+        <Reveal as="div" className="mb-6 eyebrow text-gold-soft">
           Experiences &amp; services
         </Reveal>
         <SplitHeading

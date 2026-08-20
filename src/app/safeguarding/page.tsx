@@ -49,7 +49,7 @@ export default function SafeguardingPage() {
         we will take it from there.
       </DefinitionRow>
 
-      <section className="bg-cream px-6 py-20 md:px-14 md:py-[5.5rem]">
+      <section className="bg-cream px-6 py-12 md:px-14 md:py-[4rem]">
         <div className="mx-auto w-full max-w-[77.5rem]">
           <Stagger className="grid gap-0.5 overflow-hidden rounded-2xl border border-line-warm bg-line-warm md:grid-cols-2" stagger={0.07}>
             {CARDS.map((c) => (

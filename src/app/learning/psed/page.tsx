@@ -63,7 +63,7 @@ export default function PsedPage() {
         and language rather than behind them.
       </DefinitionRow>
 
-      <section className="bg-cream px-6 py-20 md:px-14 md:py-[5.5rem]">
+      <section className="bg-cream px-6 py-12 md:px-14 md:py-[4rem]">
         <div className="mx-auto w-full max-w-[77.5rem]">
           <div className="grid gap-0.5 overflow-hidden rounded-2xl border border-line-warm bg-line-warm">
             {STRANDS.map((s, i) => (

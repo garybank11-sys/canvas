@@ -19,12 +19,13 @@ export default function EventsPage() {
     <main id="main">
       <Breadcrumbs trail={[["Home", "/"], ["Life at Canvas", "/life-at-canvas"], ["Events"]]} />
 
-      <section className="bg-cream px-6 pt-16 pb-10 md:px-14">
+      <section className="bg-cream px-6 pt-10 pb-8 md:px-14">
         <div className="mx-auto w-full max-w-[77.5rem]">
-          <Reveal as="div" y={14} className="mb-6 eyebrow text-[#7a8290]">
+          <Reveal as="div" y={14} className="mb-6 eyebrow text-[#667080]">
             Events
           </Reveal>
           <SplitHeading
+            as="h1"
             lines={["What's happening at Canvas?"]}
             className="mb-[2.125rem] max-w-[20ch] font-serif text-[clamp(2rem,4.3vw,3.875rem)] leading-[1.06] font-light tracking-[-0.026em] text-ink"
           />
@@ -47,7 +48,7 @@ export default function EventsPage() {
         </div>
       </section>
 
-      <section className="bg-cream px-6 pb-24 md:px-14">
+      <section className="bg-cream px-6 pb-14 md:px-14">
         <div className="mx-auto grid w-full max-w-[77.5rem] items-start gap-6 lg:grid-cols-[1.6fr_0.4fr]">
           <div className="grid gap-4">
             {/* CMS placeholder rows — the current site's calendar is
@@ -56,7 +57,7 @@ export default function EventsPage() {
               <div className="grid items-stretch overflow-hidden rounded-[0.875rem] border border-line-warm sm:grid-cols-[7.5rem_1fr] lg:grid-cols-[7.5rem_1fr_12.5rem]">
                 <div className="flex flex-col items-center justify-center gap-1 bg-plum py-6 text-cream">
                   <span className="font-serif text-[2.5rem] leading-none">00</span>
-                  <span className="font-sans text-[0.72rem] leading-none font-medium tracking-[0.14em] text-gold uppercase">
+                  <span className="font-sans text-[0.72rem] leading-none font-medium tracking-[0.14em] text-gold-soft uppercase">
                     Month
                   </span>
                 </div>
@@ -79,7 +80,7 @@ export default function EventsPage() {
 
             <Reveal delay={0.08}>
               <div className="grid items-stretch overflow-hidden rounded-[0.875rem] border border-line-warm sm:grid-cols-[7.5rem_1fr] lg:grid-cols-[7.5rem_1fr_12.5rem]">
-                <div className="flex flex-col items-center justify-center gap-1 bg-rust py-6 text-cream">
+                <div className="flex flex-col items-center justify-center gap-1 bg-plum py-6 text-cream">
                   <span className="font-serif text-[2.5rem] leading-none">00</span>
                   <span className="font-sans text-[0.72rem] leading-none font-medium tracking-[0.14em] uppercase">
                     Month

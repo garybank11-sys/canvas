@@ -25,7 +25,7 @@ const EASE = [0.16, 1, 0.3, 1] as const;
 
 export default function Principles() {
   return (
-    <section className="bg-plum py-[3.25rem]">
+    <section className="bg-plum py-10">
       <div className="shell grid gap-10 sm:grid-cols-2 lg:grid-cols-4 lg:gap-[2.375rem]">
         {PRINCIPLES.map((item, i) => (
           <div key={item.title}>
@@ -45,9 +45,11 @@ export default function Principles() {
               transition={{ duration: 0.8, delay: 0.18 + i * 0.1, ease: EASE }}
               className="pt-5"
             >
-              <h3 className="mb-2.5 font-serif text-[1.31rem] leading-[1.25] text-cream">
+              {/* h2, not h3: this strip carries no section heading of its
+                  own, so an h3 here skipped a level straight from the hero h1. */}
+              <h2 className="mb-2.5 font-serif text-[1.31rem] leading-[1.25] text-cream">
                 {item.title}
-              </h3>
+              </h2>
               <p className="font-sans text-[0.9rem] leading-[1.6] text-cream/72">
                 {item.body}
               </p>

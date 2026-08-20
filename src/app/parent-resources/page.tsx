@@ -74,13 +74,14 @@ export default function ParentResourcesPage() {
     <main id="main">
       <Breadcrumbs trail={[["Home", "/"], ["Canvas Journal"]]} />
 
-      <section className="bg-sand px-6 pt-16 pb-14 md:px-14">
+      <section className="bg-sand px-6 pt-10 pb-10 md:px-14">
         <div className="mx-auto w-full max-w-[77.5rem]">
-          <Reveal as="div" y={14} className="mb-6 eyebrow text-[#7a8290]">
+          <Reveal as="div" y={14} className="mb-6 eyebrow text-[#667080]">
             Canvas Journal
           </Reveal>
           <div className="mb-[2.125rem] flex flex-wrap items-end gap-9">
             <SplitHeading
+              as="h1"
               lines={["Growing together."]}
               className="max-w-[18ch] flex-1 basis-[30rem] font-serif text-[clamp(2.2rem,4.6vw,4rem)] leading-[1.06] font-light tracking-[-0.026em] text-ink"
             />
@@ -110,7 +111,7 @@ export default function ParentResourcesPage() {
         </div>
       </section>
 
-      <section className="bg-cream px-6 py-14 pb-20 md:px-14">
+      <section className="bg-cream px-6 py-10 pb-12 md:px-14">
         <div className="mx-auto w-full max-w-[77.5rem]">
           {/* Featured — the one article that exists in full */}
           <Reveal>

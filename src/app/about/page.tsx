@@ -35,7 +35,7 @@ export default function AboutPage() {
         eyebrow="About Canvas"
         lines={["A blank canvas for", "every child's imagination."]}
         intro="Every child sees the world differently. Canvas was founded on the belief that early education should create space for children to explore those differences rather than asking every child to learn in exactly the same way."
-        className="pt-[8.5rem] md:pt-[10rem]"
+        className="pt-[5.5rem] md:pt-[7rem]"
       />
 
       <Section>
@@ -112,11 +112,11 @@ export default function AboutPage() {
         </div>
       </Section>
 
-      <Section bg="bg-sand" className="md:py-[5.625rem]">
+      <Section bg="bg-sand" className="md:py-[4rem]">
         <Stagger className="grid gap-11 md:grid-cols-3" stagger={0.12}>
           {PILLARS.map((p) => (
             <StaggerItem key={p.label}>
-              <div className="mb-[1.125rem] eyebrow text-[#7a8290]">{p.label}</div>
+              <div className="mb-[1.125rem] eyebrow text-[#667080]">{p.label}</div>
               <p className="m-0 font-sans text-[1.03rem] leading-[1.72] text-body md:text-[1.09rem]">
                 {p.body}
               </p>

@@ -17,9 +17,9 @@ export const metadata: Metadata = {
 };
 
 const STEPS = [
-  { rule: "border-peach", n: "01", ink: "text-rust", title: "Discover Canvas", body: "Explore our philosophy, learning approach and school life." },
+  { rule: "border-peach", n: "01", ink: "text-plum", title: "Discover Canvas", body: "Explore our philosophy, learning approach and school life." },
   { rule: "border-gold", n: "02", ink: "text-gold-deep", title: "Arrange a visit", body: "Request a convenient date. Tours run throughout the year." },
-  { rule: "border-green", n: "03", ink: "text-[#2f8577]", title: "Meet the team", body: "Discuss your child's needs and learn more about the programme." },
+  { rule: "border-green", n: "03", ink: "text-[#26705f]", title: "Meet the team", body: "Discuss your child's needs and learn more about the programme." },
   { rule: "border-blue", n: "04", ink: "text-[#2c5686]", title: "Apply", body: "Complete the admission process. Documentation list to be confirmed by the school." },
   { rule: "border-plum", n: "05", ink: "text-plum", title: "Prepare for the first day", body: "Settling-in guidance once enrolment is confirmed." },
 ];
@@ -79,17 +79,18 @@ export default function AdmissionsPage() {
       <Breadcrumbs trail={[["Home", "/"], ["Admissions"]]} />
 
       {/* Hero */}
-      <section className="relative overflow-hidden bg-sand px-6 py-16 md:px-14 md:py-[5.25rem]">
+      <section className="relative overflow-hidden bg-sand px-6 py-10 md:px-14 md:py-[4rem]">
         <div
           aria-hidden
           className="pointer-events-none absolute -bottom-[12.5rem] -left-[10rem] h-[30rem] w-[30rem] rounded-full bg-[#fdf6e3]"
         />
         <div className="relative mx-auto grid w-full max-w-[77.5rem] items-center gap-12 lg:grid-cols-[1.1fr_0.9fr] lg:gap-14">
           <div>
-            <Reveal as="div" className="mb-6 eyebrow text-[#7a8290]">
+            <Reveal as="div" className="mb-6 eyebrow text-[#667080]">
               Admissions
             </Reveal>
             <SplitHeading
+              as="h1"
               lines={["Your child's Canvas journey", "can start with a visit."]}
               className="mb-[1.625rem] max-w-[20ch] font-serif text-[clamp(2.1rem,4.4vw,4.125rem)] leading-[1.06] font-light tracking-[-0.026em] text-ink"
             />
@@ -127,7 +128,7 @@ export default function AdmissionsPage() {
       </DefinitionRow>
 
       {/* Process */}
-      <section className="bg-cream px-6 py-20 md:px-14 md:py-24">
+      <section className="bg-cream px-6 py-12 md:px-14 md:py-16">
         <div className="mx-auto w-full max-w-[77.5rem]">
           <SplitHeading
             lines={["The admission process,", "step by step."]}
@@ -151,11 +152,11 @@ export default function AdmissionsPage() {
       </section>
 
       {/* Age guidance */}
-      <section id="finder" className="scroll-mt-24 bg-sand px-6 py-20 md:px-14 md:py-[5.5rem]">
+      <section id="finder" className="scroll-mt-24 bg-sand px-6 py-12 md:px-14 md:py-[4rem]">
         <Reveal className="mx-auto w-full max-w-[65rem] rounded-[1.125rem] border border-line-warm bg-cream px-8 py-10 md:px-[3.25rem] md:py-12">
           <div className="grid items-center gap-10 md:grid-cols-2 md:gap-12">
             <div>
-              <div className="mb-[1.125rem] eyebrow text-[#7a8290]">Age guidance</div>
+              <div className="mb-[1.125rem] eyebrow text-[#667080]">Age guidance</div>
               <h2 className="mb-[1.125rem] font-serif text-[1.75rem] leading-[1.12] font-light tracking-[-0.02em] text-ink md:text-[2.5rem]">
                 Where might my child begin?
               </h2>
@@ -194,10 +195,10 @@ export default function AdmissionsPage() {
       </section>
 
       {/* Book a visit */}
-      <section id="visit" className="scroll-mt-24 bg-plum px-6 py-20 md:px-14 md:py-24">
+      <section id="visit" className="scroll-mt-24 bg-plum px-6 py-12 md:px-14 md:py-16">
         <div className="mx-auto grid w-full max-w-[73.75rem] items-start gap-14 lg:grid-cols-[0.82fr_1.18fr] lg:gap-16">
           <div>
-            <Reveal as="div" className="mb-[1.375rem] eyebrow text-gold">
+            <Reveal as="div" className="mb-[1.375rem] eyebrow text-gold-soft">
               Book a visit
             </Reveal>
             <SplitHeading
@@ -212,7 +213,7 @@ export default function AdmissionsPage() {
             </Reveal>
             <Reveal delay={0.18}>
               <div className="grid gap-4 border-t border-cream/20 pt-[1.625rem]">
-                <a href="tel:+917737665414" className="font-sans text-[1.06rem] leading-none font-medium text-gold">
+                <a href="tel:+917737665414" className="font-sans text-[1.06rem] leading-none font-medium text-gold-soft">
                   Prefer to talk? +91 77376 65414
                 </a>
                 <a
@@ -237,7 +238,7 @@ export default function AdmissionsPage() {
       </section>
 
       {/* FAQs */}
-      <section id="faqs" className="scroll-mt-24 bg-cream px-6 py-20 md:px-14 md:py-24">
+      <section id="faqs" className="scroll-mt-24 bg-cream px-6 py-12 md:px-14 md:py-16">
         <div className="mx-auto w-full max-w-[62.5rem]">
           <SplitHeading
             lines={["Admissions questions, answered."]}

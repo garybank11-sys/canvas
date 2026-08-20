@@ -18,18 +18,22 @@ export default function ContactPage() {
     <main id="main">
       <Breadcrumbs trail={[["Home", "/"], ["Contact"]]} />
 
-      <section className="bg-sand px-6 pt-16 pb-[4.75rem] md:px-14">
+      <section className="bg-sand px-6 pt-10 pb-12 md:px-14">
         <div className="mx-auto w-full max-w-[77.5rem]">
-          <Reveal as="div" y={14} className="mb-6 eyebrow text-[#7a8290]">
+          <Reveal as="div" y={14} className="mb-6 eyebrow text-[#667080]">
             Contact
           </Reveal>
+          {/* No max-width: at 20ch this wrapped to two lines and left a
+              526x190 band of bare sand beside it. Unconstrained it sets on one
+              line from 768px up and wraps naturally on phones. */}
           <SplitHeading
+            as="h1"
             lines={["Come and meet us in Jodhpur."]}
-            className="mb-[1.875rem] max-w-[20ch] font-serif text-[clamp(2rem,4.3vw,3.875rem)] leading-[1.06] font-light tracking-[-0.026em] text-ink"
+            className="mb-[1.875rem] font-serif text-[clamp(2rem,4.3vw,3.875rem)] leading-[1.06] font-light tracking-[-0.026em] text-ink"
           />
           <Stagger className="grid gap-0.5 overflow-hidden rounded-[0.875rem] border border-line-warm bg-line-warm md:grid-cols-3" stagger={0.09}>
             <StaggerItem className="bg-cream px-8 py-[1.875rem]">
-              <div className="mb-3.5 eyebrow text-[#7a8290]">Visit</div>
+              <div className="mb-3.5 eyebrow text-[#667080]">Visit</div>
               <address className="m-0 font-sans text-[1.03rem] leading-[1.7] not-italic text-ink">
                 Canvas International Pre-School
                 <br />
@@ -41,7 +45,7 @@ export default function ContactPage() {
               </address>
             </StaggerItem>
             <StaggerItem className="bg-cream px-8 py-[1.875rem]">
-              <div className="mb-3.5 eyebrow text-[#7a8290]">Talk</div>
+              <div className="mb-3.5 eyebrow text-[#667080]">Talk</div>
               <div className="grid gap-3">
                 <a href="tel:+917737665414" className="font-sans text-[1.19rem] leading-[1.3] font-medium text-plum">
                   +91 77376 65414
@@ -60,7 +64,7 @@ export default function ContactPage() {
               </div>
             </StaggerItem>
             <StaggerItem className="bg-cream px-8 py-[1.875rem]">
-              <div className="mb-3.5 eyebrow text-[#7a8290]">Follow</div>
+              <div className="mb-3.5 eyebrow text-[#667080]">Follow</div>
               <div className="grid justify-items-start gap-3">
                 <a
                   href="https://www.instagram.com/canvas_chb_official/"
@@ -82,7 +86,7 @@ export default function ContactPage() {
         </div>
       </section>
 
-      <section className="bg-cream px-6 py-20 md:px-14">
+      <section className="bg-cream px-6 py-12 md:px-14">
         <div className="mx-auto grid w-full max-w-[77.5rem] items-start gap-14 lg:grid-cols-2">
           <div>
             <Reveal>

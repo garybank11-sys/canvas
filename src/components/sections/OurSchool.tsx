@@ -22,7 +22,7 @@ export default function OurSchool() {
   const rotate = useTransform(scrollYProgress, [0, 1], [reduced ? 0 : -7, reduced ? 0 : 7]);
 
   return (
-    <section id="our-school" className="bg-cream py-24 md:py-[6.875rem]">
+    <section id="our-school" className="bg-cream py-14 md:py-[4.5rem]">
       <div className="shell grid items-center gap-14 lg:grid-cols-[0.92fr_1.08fr] lg:gap-[4.75rem]">
         <div ref={ref} className="relative mx-auto w-full max-w-[26rem] lg:max-w-none">
           <motion.div style={{ rotate }}>
@@ -40,14 +40,14 @@ export default function OurSchool() {
             whileInView={{ scale: 1, rotate: -9, opacity: 1 }}
             viewport={{ once: true, margin: "0px 0px -12% 0px" }}
             transition={{ type: "spring", stiffness: 180, damping: 12, delay: 0.55 }}
-            className="absolute -right-2 top-3 flex h-[5.125rem] w-[5.125rem] items-center justify-center rounded-full bg-green-wash font-hand text-[1.6rem] font-medium text-[#2f8577]"
+            className="absolute -right-2 top-3 flex h-[5.125rem] w-[5.125rem] items-center justify-center rounded-full bg-green-wash font-hand text-[1.6rem] font-medium text-[#26705f]"
           >
             hello!
           </motion.div>
         </div>
 
         <div>
-          <Reveal as="div" className="mb-[1.375rem] eyebrow text-[#7a8290]">
+          <Reveal as="div" className="mb-[1.375rem] eyebrow text-[#667080]">
             Our school
           </Reveal>
 

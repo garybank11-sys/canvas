@@ -46,7 +46,7 @@ export default function ParentStoriesPage() {
         className="pt-16"
       />
 
-      <section className="bg-cream px-6 py-20 md:px-14">
+      <section className="bg-cream px-6 py-12 md:px-14">
         <div className="mx-auto w-full max-w-[73.75rem]">
           <div className="mb-5 grid items-stretch gap-7 lg:grid-cols-[1.15fr_0.85fr]">
             <Reveal className="flex">

@@ -49,7 +49,7 @@ export default function Footer() {
             <span className="flex h-8 w-8 items-center justify-center rounded-[0.56rem] bg-plum font-serif text-[1.125rem] leading-none text-cream">
               C
             </span>
-            <span className="font-hand text-[1.5rem] leading-none font-semibold text-plum">
+            <span className="font-hand text-[1.5rem] leading-none font-semibold text-rust">
               Canvas
             </span>
           </div>

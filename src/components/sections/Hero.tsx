@@ -29,7 +29,7 @@ export default function Hero() {
     <section
       id="top"
       ref={ref}
-      className="relative overflow-hidden bg-cream pt-[8.5rem] pb-20 md:pt-[10.5rem] md:pb-[5.5rem]"
+      className="relative overflow-hidden bg-cream pt-[5.5rem] pb-12 md:pt-[7rem] md:pb-[4rem]"
     >
       {/* The pale disc from the source artwork, kept as the anchor the
           shader field blooms around. */}
@@ -42,7 +42,7 @@ export default function Hero() {
             initial={reduced ? {} : { opacity: 0, y: 14 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8, ease: EASE }}
-            className="mb-6 flex items-center gap-2.5 eyebrow text-[#7a8290]"
+            className="mb-6 flex items-center gap-2.5 eyebrow text-[#667080]"
           >
             <motion.span
               initial={reduced ? {} : { scaleX: 0 }}

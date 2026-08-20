@@ -23,11 +23,11 @@ const PROGRAMMES: { id: string; photo: PhotoId; href: string }[] = [
 
 export default function Programmes() {
   return (
-    <section id="learning" className="bg-sand py-24 md:py-[6.5rem]">
+    <section id="learning" className="bg-sand py-14 md:py-[4.5rem]">
       <div className="shell">
         <div className="mb-[2.875rem] flex flex-wrap items-end gap-8">
           <div className="flex-1 basis-[30rem]">
-            <Reveal as="div" className="mb-5 eyebrow text-[#7a8290]">
+            <Reveal as="div" className="mb-5 eyebrow text-[#667080]">
               Programmes
             </Reveal>
             <SplitHeading

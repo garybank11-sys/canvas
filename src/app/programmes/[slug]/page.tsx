@@ -49,11 +49,11 @@ const FOCUS = [
 ];
 
 const DAY = [
-  { n: "01", ink: "text-rust", title: "Arrive" },
+  { n: "01", ink: "text-plum", title: "Arrive" },
   { n: "02", ink: "text-gold-deep", title: "Explore" },
-  { n: "03", ink: "text-[#2f8577]", title: "Talk & read" },
+  { n: "03", ink: "text-[#26705f]", title: "Talk & read" },
   { n: "04", ink: "text-[#2c5686]", title: "Move" },
-  { n: "05", ink: "text-rust", title: "Create" },
+  { n: "05", ink: "text-plum", title: "Create" },
   { n: "06", ink: "text-plum", title: "Reflect" },
 ];
 
@@ -71,7 +71,7 @@ export default async function ProgrammePage({
     <main id="main">
       <Breadcrumbs trail={[["Home", "/"], ["Programmes", "/programmes"], [p.name]]} />
 
-      <section className="bg-sand px-6 py-16 md:px-14 md:py-20">
+      <section className="bg-sand px-6 py-10 md:px-14 md:py-14">
         <div className="mx-auto grid w-full max-w-[77.5rem] items-center gap-12 lg:grid-cols-[1.05fr_0.95fr] lg:gap-14">
           <div>
             <Reveal className="mb-[1.625rem] flex flex-wrap gap-2.5">
@@ -79,6 +79,7 @@ export default async function ProgrammePage({
               <CmsChip>Timings · CMS</CmsChip>
             </Reveal>
             <SplitHeading
+              as="h1"
               lines={[p.name]}
               className="mb-6 font-serif text-[clamp(2.2rem,4.6vw,4rem)] leading-[1.06] font-light tracking-[-0.026em] text-ink"
             />
@@ -108,7 +109,7 @@ export default async function ProgrammePage({
         </div>
       </section>
 
-      <Section className="md:py-[5.5rem]">
+      <Section className="md:py-[4rem]">
         <div className="grid items-start gap-14 lg:grid-cols-[0.92fr_1.08fr] lg:gap-[4.375rem]">
           <div>
             <SplitHeading
@@ -132,7 +133,7 @@ export default async function ProgrammePage({
           </div>
 
           <div>
-            <Reveal as="div" className="mb-[1.375rem] font-sans text-[0.94rem] font-medium tracking-[0.06em] text-[#7a8290] uppercase">
+            <Reveal as="div" className="mb-[1.375rem] font-sans text-[0.94rem] font-medium tracking-[0.06em] text-[#667080] uppercase">
               What we focus on
             </Reveal>
             <Stagger className="grid gap-0.5 overflow-hidden rounded-[0.875rem] border border-line-warm bg-line-warm sm:grid-cols-2" stagger={0.06}>
@@ -155,7 +156,7 @@ export default async function ProgrammePage({
         </div>
       </Section>
 
-      <Section bg="bg-sand" className="md:py-20">
+      <Section bg="bg-sand">
         <SplitHeading
           lines={["An example day at this stage"]}
           className="mb-8 font-serif text-[clamp(1.7rem,3.2vw,2.5rem)] leading-[1.12] font-light tracking-[-0.02em] text-ink"
@@ -177,7 +178,7 @@ export default async function ProgrammePage({
         </Reveal>
       </Section>
 
-      <section className="bg-cream px-6 py-20 md:px-14 md:py-[5.5rem]">
+      <section className="bg-cream px-6 py-12 md:px-14 md:py-[4rem]">
         <div className="mx-auto w-full max-w-[62.5rem]">
           <SplitHeading
             lines={["Questions parents ask about this stage"]}
@@ -208,7 +209,7 @@ export default async function ProgrammePage({
         </div>
       </section>
 
-      <section className="bg-plum px-6 py-[4.375rem] md:px-14">
+      <section className="bg-plum px-6 py-12 md:px-14">
         <div className="mx-auto flex w-full max-w-[77.5rem] flex-wrap items-center gap-7">
           <Reveal className="flex-1 basis-[28rem]">
             <h2 className="mb-2.5 font-serif text-[1.7rem] leading-[1.15] font-light tracking-[-0.02em] text-cream md:text-[2.125rem]">
@@ -232,7 +233,7 @@ export default async function ProgrammePage({
         </div>
       </section>
 
-      <section className="bg-cream px-6 py-10 md:px-14">
+      <section className="bg-cream px-6 py-8 md:px-14">
         <div className="mx-auto w-full max-w-[77.5rem]">
           <AmberNote>
             This page is the reusable template for all four programmes. Ages,

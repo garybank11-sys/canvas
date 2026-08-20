@@ -19,7 +19,7 @@ export default function Wordmark({
         C
       </span>
       <span className="block">
-        <span className="block font-hand text-[1.5rem] leading-[0.85] font-semibold text-plum">
+        <span className={`block font-hand text-[1.5rem] leading-[0.85] font-semibold ${tone === "cream" ? "text-rust" : "text-plum"}`}>
           Canvas
         </span>
         {!compact && (

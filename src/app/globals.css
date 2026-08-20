@@ -8,7 +8,8 @@
    type are untouched, so every existing utility (bg-plum, text-gold,
    border-line-tan …) keeps working. The names are historical:
 
-     plum   ->  brand magenta   #e6007e
+     plum   ->  brand magenta   #d9007a  (ref #e6007e, darkened
+                                       3% to clear AA 4.5:1 both ways)
      rust   ->  magenta hover   #ff4da6
      ink    ->  navy            #26313d
      gold   ->  brand yellow    #ffe500
@@ -24,7 +25,7 @@
   /* Navy & magenta (token names kept for compatibility) */
   --color-ink: #26313d;
   --color-ink-soft: #44505e;
-  --color-plum: #e6007e;
+  --color-plum: #d9007a;
   --color-plum-deep: #c30069;
   --color-plum-mid: #a30057;
   /* deepest ground — footer + mobile menu overlay. Navy in the new
@@ -45,7 +46,7 @@
 
   /* Muted text */
   --color-muted: #6b7280;
-  --color-muted-warm: #7a8290;
+  --color-muted-warm: #667080;
   --color-body: #4a5561;
 
   /* Accents — the four developmental strands */
@@ -60,7 +61,7 @@
   --color-gold-deep: #7a6400;
   --color-green: #7fd1c4;
   --color-green-ink: #10403a;
-  --color-green-mid: #2f8577;
+  --color-green-mid: #26705f;
   --color-green-wash: #dff2ee;
   --color-blue: #8fb7e8;
   --color-blue-deep: #7aa6dd;

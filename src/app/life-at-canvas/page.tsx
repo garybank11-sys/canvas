@@ -35,13 +35,14 @@ export default function LifeAtCanvasPage() {
     <main id="main">
       <Breadcrumbs trail={[["Home", "/"], ["Life at Canvas"]]} />
 
-      <section className="bg-cream px-6 pt-16 pb-11 md:px-14">
+      <section className="bg-cream px-6 pt-10 pb-8 md:px-14">
         <div className="mx-auto w-full max-w-[77.5rem]">
-          <Reveal as="div" y={14} className="mb-6 eyebrow text-[#7a8290]">
+          <Reveal as="div" y={14} className="mb-6 eyebrow text-[#667080]">
             Life at Canvas
           </Reveal>
           <div className="mb-9 flex flex-wrap items-end gap-9">
             <SplitHeading
+              as="h1"
               lines={["Childhood, as it happens."]}
               className="max-w-[18ch] flex-1 basis-[32rem] font-serif text-[clamp(2.2rem,4.7vw,4.25rem)] leading-[1.05] font-light tracking-[-0.028em] text-ink"
             />
@@ -74,7 +75,7 @@ export default function LifeAtCanvasPage() {
         </div>
       </section>
 
-      <section className="bg-cream px-6 pb-24 md:px-14">
+      <section className="bg-cream px-6 pb-14 md:px-14">
         <div className="mx-auto w-full max-w-[77.5rem]">
           <div className="grid auto-rows-[12.5rem] grid-cols-2 gap-3.5 md:grid-cols-4">
             {TILES.map((t, i) =>

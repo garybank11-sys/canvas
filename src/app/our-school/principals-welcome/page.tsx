@@ -25,7 +25,7 @@ export default function PrincipalsWelcomePage() {
     <main id="main">
       <Breadcrumbs trail={[["Home", "/"], ["Our School", "/about"], ["Principal's Welcome"]]} />
 
-      <section className="bg-cream px-6 py-16 md:px-14 md:py-[5.25rem]">
+      <section className="bg-cream px-6 py-10 md:px-14 md:py-[4rem]">
         <div className="mx-auto grid w-full max-w-[71.25rem] items-start gap-12 lg:grid-cols-[0.8fr_1.2fr] lg:gap-16">
           <div className="mx-auto w-full max-w-[22rem] lg:sticky lg:top-28 lg:max-w-none">
             <RevealImage
@@ -49,10 +49,11 @@ export default function PrincipalsWelcomePage() {
           </div>
 
           <div>
-            <Reveal as="div" className="mb-[1.625rem] eyebrow text-[#7a8290]">
+            <Reveal as="div" className="mb-[1.625rem] eyebrow text-[#667080]">
               A welcome from our principal
             </Reveal>
             <SplitHeading
+              as="h1"
               lines={["The early years lay the", "foundation for a lifelong", "relationship with learning."]}
               className="mb-[2.125rem] max-w-[22ch] font-serif text-[clamp(2rem,4vw,3.625rem)] leading-[1.08] font-light tracking-[-0.026em] text-ink"
             />

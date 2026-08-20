@@ -53,7 +53,7 @@ export default function Testimonials() {
   const others = VOICES.filter((_, i) => i !== index);
 
   return (
-    <section className="bg-gold py-24 md:py-[6.5rem]">
+    <section className="bg-gold py-14 md:py-[4.5rem]">
       <div className="shell">
         <Reveal as="div" className="mb-5 eyebrow text-gold-deep">
           Parent voices

@@ -61,13 +61,13 @@ export default function VisitForm() {
               return (
                 <div key={s} className="grid flex-1 gap-2.5">
                   <motion.span
-                    animate={{ backgroundColor: on ? "#e6007e" : "#e2ded4" }}
+                    animate={{ backgroundColor: on ? "#d9007a" : "#e2ded4" }}
                     transition={{ duration: 0.4 }}
                     className="block h-1 rounded-sm"
                   />
                   <span
                     className={`font-sans text-[0.72rem] leading-none font-medium tracking-[0.06em] uppercase ${
-                      on ? "text-plum" : "text-[#7a8290]"
+                      on ? "text-plum" : "text-[#667080]"
                     }`}
                   >
                     {s}

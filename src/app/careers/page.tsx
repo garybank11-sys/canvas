@@ -17,18 +17,19 @@ export default function CareersPage() {
     <main id="main">
       <Breadcrumbs trail={[["Home", "/"], ["Our School", "/about"], ["Careers"]]} />
 
-      <section className="bg-green px-6 py-16 md:px-14 md:py-20">
+      <section className="bg-gold px-6 py-10 md:px-14 md:py-14">
         <div className="mx-auto grid w-full max-w-[77.5rem] items-center gap-12 lg:grid-cols-[1.15fr_0.85fr] lg:gap-14">
           <div>
-            <Reveal as="div" className="mb-[1.625rem] eyebrow text-green-ink">
+            <Reveal as="div" className="mb-[1.625rem] eyebrow text-gold-deep">
               Join our team
             </Reveal>
             <SplitHeading
+              as="h1"
               lines={["Work where the first", "five years happen."]}
-              className="mb-[1.625rem] max-w-[20ch] font-serif text-[clamp(2.1rem,4.2vw,3.75rem)] leading-[1.06] font-light tracking-[-0.026em] text-[#10403a]"
+              className="mb-[1.625rem] max-w-[20ch] font-serif text-[clamp(2.1rem,4.2vw,3.75rem)] leading-[1.06] font-light tracking-[-0.026em] text-ink"
             />
             <Reveal delay={0.14}>
-              <p className="m-0 max-w-[52ch] font-sans text-[1.06rem] leading-[1.66] text-green-ink md:text-[1.19rem]">
+              <p className="m-0 max-w-[52ch] font-sans text-[1.06rem] leading-[1.66] text-ink-soft md:text-[1.19rem]">
                 Early years is the part of education where an individual adult makes
                 the most difference to an individual child. If that appeals to you,
                 we would like to hear from you.

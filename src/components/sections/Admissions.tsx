@@ -25,7 +25,7 @@ const STEPS = [
  */
 export default function Admissions() {
   return (
-    <section id="admissions" className="relative bg-gold px-6 pt-20 pb-24 md:px-14 md:pt-[5.75rem] md:pb-[6.5rem]">
+    <section id="admissions" className="relative bg-gold px-6 pt-12 pb-14 md:px-14 md:pt-[4rem] md:pb-[4.5rem]">
       {/* Teeth biting up into the section above */}
       <div aria-hidden className="pointer-events-none absolute right-0 bottom-full left-0 text-gold">
         <Zigzag flip />

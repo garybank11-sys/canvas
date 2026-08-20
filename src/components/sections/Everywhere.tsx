@@ -32,7 +32,7 @@ function Tile({
 
 export default function Everywhere() {
   return (
-    <section className="bg-ink py-24 md:py-[6.5rem]">
+    <section className="bg-ink py-14 md:py-[4.5rem]">
       <div className="shell">
         <div className="mb-11 flex flex-wrap items-end gap-8">
           <SplitHeading
@@ -134,7 +134,7 @@ export default function Everywhere() {
             <h3 className="mb-2 font-serif text-[1.1rem] leading-[1.15] text-blue-dark md:text-[1.375rem]">
               Transport
             </h3>
-            <p className="font-sans text-[0.8rem] leading-[1.55] text-blue-mid md:text-[0.875rem]">
+            <p className="font-sans text-[0.8rem] leading-[1.55] text-blue-ink md:text-[0.875rem]">
               Van and auto arrangements are available. Routes to be confirmed by the
               school.
             </p>

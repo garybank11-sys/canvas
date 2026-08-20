@@ -74,13 +74,14 @@ export default function CalendarPage() {
     <main id="main">
       <Breadcrumbs trail={[["Home", "/"], ["Life at Canvas", "/life-at-canvas"], ["Calendar"]]} />
 
-      <section className="bg-cream px-6 pt-16 pb-10 md:px-14">
+      <section className="bg-cream px-6 pt-10 pb-8 md:px-14">
         <div className="mx-auto flex w-full max-w-[77.5rem] flex-wrap items-end gap-7">
           <div className="flex-1 basis-[26rem]">
-            <Reveal as="div" y={14} className="mb-[1.375rem] eyebrow text-[#7a8290]">
+            <Reveal as="div" y={14} className="mb-[1.375rem] eyebrow text-[#667080]">
               School calendar
             </Reveal>
             <SplitHeading
+              as="h1"
               lines={["Term dates and what's on."]}
               className="m-0 font-serif text-[clamp(1.9rem,3.8vw,3.25rem)] leading-[1.08] font-light tracking-[-0.024em] text-ink"
             />
@@ -113,7 +114,7 @@ export default function CalendarPage() {
         </div>
       </section>
 
-      <section className="bg-cream px-6 pb-24 md:px-14">
+      <section className="bg-cream px-6 pb-14 md:px-14">
         <div className="mx-auto w-full max-w-[77.5rem]">
           <Reveal className="mb-6 flex flex-wrap gap-5">
             {LEGEND.map((l) => (
@@ -139,16 +140,18 @@ export default function CalendarPage() {
                 {WEEKS.flat().map((cell, i) => (
                   <div
                     key={i}
-                    className={`min-h-[7.375rem] px-3.5 py-3 ${cell.weekend ? "bg-sand" : "bg-cream"} ${
-                      cell.today ? "outline-2 -outline-offset-2 outline-plum" : ""
-                    }`}
+                    // Adjacent-month cells recede via their ground, not via a
+                    // washed-out numeral — #a3a9b0 date text was only 2.3:1.
+                    className={`min-h-[7.375rem] px-3.5 py-3 ${
+                      cell.muted ? "bg-shell" : cell.weekend ? "bg-sand" : "bg-cream"
+                    } ${cell.today ? "outline-2 -outline-offset-2 outline-plum" : ""}`}
                   >
                     <span
                       className={`font-sans text-[0.94rem] leading-none ${
                         cell.today
                           ? "font-medium text-plum"
                           : cell.muted
-                            ? "text-[#a3a9b0]"
+                            ? "text-[#626b79]"
                             : cell.weekend
                               ? "text-muted"
                               : "text-ink"

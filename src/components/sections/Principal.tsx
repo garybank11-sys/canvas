@@ -10,7 +10,7 @@ export default function Principal() {
   const reduced = useReducedMotion();
 
   return (
-    <section id="principal" className="bg-sand py-24 md:py-[6.25rem]">
+    <section id="principal" className="bg-sand py-14 md:py-[4.5rem]">
       <div className="mx-auto grid w-full max-w-[71.25rem] items-center gap-12 px-6 md:px-14 lg:grid-cols-[0.78fr_1.22fr] lg:gap-16">
         <div className="mx-auto w-full max-w-[22rem] lg:max-w-none">
           <RevealImage
@@ -22,7 +22,7 @@ export default function Principal() {
         </div>
 
         <div>
-          <Reveal as="div" className="mb-6 eyebrow text-[#7a8290]">
+          <Reveal as="div" className="mb-6 eyebrow text-[#667080]">
             A welcome from our principal
           </Reveal>
 

@@ -61,10 +61,10 @@ export default function Approach() {
   const reduced = useReducedMotion();
 
   return (
-    <section id="approach" className="overflow-hidden bg-cream py-24 md:py-28">
+    <section id="approach" className="overflow-hidden bg-cream py-14 md:py-[4.5rem]">
       <div className="shell grid items-center gap-14 lg:grid-cols-2 lg:gap-[4.375rem]">
         <div>
-          <Reveal as="div" className="mb-[1.375rem] eyebrow text-[#7a8290]">
+          <Reveal as="div" className="mb-[1.375rem] eyebrow text-[#667080]">
             Our approach
           </Reveal>
 
@@ -147,7 +147,7 @@ export default function Approach() {
             transition={{ type: "spring", stiffness: 130, damping: 15, delay: 0.72 }}
             className="relative z-2 flex h-[31%] w-[31%] items-center justify-center rounded-full bg-plum p-3.5 text-center"
           >
-            <span className="font-serif text-[1.05rem] leading-[1.15] text-gold md:text-[1.31rem]">
+            <span className="font-serif text-[1.05rem] leading-[1.15] text-gold-soft md:text-[1.31rem]">
               The whole child
             </span>
           </motion.div>

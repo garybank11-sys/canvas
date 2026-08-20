@@ -47,11 +47,11 @@ function Frame({
 
 export default function Gallery() {
   return (
-    <section id="gallery" className="bg-cream py-24 md:py-[6.5rem]">
+    <section id="gallery" className="bg-cream py-14 md:py-[4.5rem]">
       <div className="shell">
         <div className="mb-10 flex flex-wrap items-end gap-8">
           <div className="flex-1 basis-[26rem]">
-            <Reveal as="div" className="mb-5 eyebrow text-[#7a8290]">
+            <Reveal as="div" className="mb-5 eyebrow text-[#667080]">
               Life at Canvas
             </Reveal>
             <SplitHeading

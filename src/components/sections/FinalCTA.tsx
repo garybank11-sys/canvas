@@ -23,7 +23,7 @@ export default function FinalCTA() {
     <section
       ref={ref}
       id="visit"
-      className="relative overflow-hidden bg-ink px-6 py-28 md:px-14 md:py-[7.5rem]"
+      className="relative overflow-hidden bg-ink px-6 py-16 md:px-14 md:py-[4.5rem]"
     >
       {/* Photograph, then the printed stripe pattern over it — the banner keeps
           the design's paper texture but gains a face. */}

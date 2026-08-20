@@ -83,12 +83,13 @@ export default function ApproachPage() {
     <main id="main">
       <Breadcrumbs trail={[["Home", "/"], ["Learning"]]} />
 
-      <section className="bg-sand px-6 pt-16 pb-[4.75rem] md:px-14">
+      <section className="bg-sand px-6 pt-10 pb-12 md:px-14">
         <div className="mx-auto w-full max-w-[77.5rem]">
-          <Reveal as="div" y={14} className="mb-6 eyebrow text-[#7a8290]">
+          <Reveal as="div" y={14} className="mb-6 eyebrow text-[#667080]">
             Our approach
           </Reveal>
           <SplitHeading
+            as="h1"
             lines={["How little minds", "learn at Canvas."]}
             className="mb-8 max-w-[24ch] font-serif text-[clamp(2.3rem,5vw,4.5rem)] leading-[1.04] font-light tracking-[-0.028em] text-ink"
           />
@@ -120,7 +121,7 @@ export default function ApproachPage() {
         stage rather than a single pace for the whole group.
       </DefinitionRow>
 
-      <Section className="md:py-24">
+      <Section>
         <SplitHeading
           lines={["Six ways a child grows here."]}
           className="mb-3.5 font-serif text-[clamp(1.9rem,3.7vw,2.875rem)] leading-[1.1] font-light tracking-[-0.02em] text-ink"
@@ -156,7 +157,7 @@ export default function ApproachPage() {
         </AmberNote>
       </Section>
 
-      <Section bg="bg-ink" className="md:py-24">
+      <Section bg="bg-ink">
         <div className="grid items-center gap-14 lg:grid-cols-2 lg:gap-16">
           <div>
             <Reveal as="div" className="mb-[1.375rem] eyebrow text-gold">
@@ -200,7 +201,7 @@ export default function ApproachPage() {
         </div>
       </Section>
 
-      <Section className="md:py-24">
+      <Section>
         <SplitHeading
           lines={["Beyond the classroom."]}
           className="mb-3.5 font-serif text-[clamp(1.9rem,3.7vw,2.875rem)] leading-[1.1] font-light tracking-[-0.02em] text-ink"

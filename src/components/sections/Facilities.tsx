@@ -53,7 +53,7 @@ function PhotoTile({
 
 export default function Facilities() {
   return (
-    <section id="facilities" className="bg-cream py-24 md:py-[6.5rem]">
+    <section id="facilities" className="bg-cream py-14 md:py-[4.5rem]">
       <div className="shell">
         <div className="mb-10 flex flex-wrap items-end gap-8">
           <SplitHeading

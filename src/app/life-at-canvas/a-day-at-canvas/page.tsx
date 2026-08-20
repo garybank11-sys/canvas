@@ -25,7 +25,7 @@ const STEPS: {
   {
     n: "01",
     dot: "bg-peach",
-    num: "text-rust",
+    num: "text-plum",
     title: "Arrive & settle",
     body: "Bags on hooks, shoes off, a familiar face at the door. Some children run in; some need a minute and a hand. Both are fine. The routine is the same every morning on purpose — knowing what happens next is what makes a small child brave.",
     media: (
@@ -45,7 +45,7 @@ const STEPS: {
   {
     n: "03",
     dot: "bg-green",
-    num: "text-[#2f8577]",
+    num: "text-[#26705f]",
     title: "Talk, read & listen",
     body: "Stories, songs, phonics and a great deal of conversation. Children are asked what they think, and then given time to answer — which is rarer, and harder, than it sounds.",
     media: (
@@ -62,7 +62,7 @@ const STEPS: {
   {
     n: "05",
     dot: "bg-peach",
-    num: "text-rust",
+    num: "text-plum",
     title: "Create & express",
     body: "Paint, paper, glue, music, dressing up. Some of it goes home; some of it goes on the wall. The point is never the finished object — it is the child deciding what to make.",
     media: (
@@ -94,12 +94,13 @@ export default function DayAtCanvasPage() {
     <main id="main">
       <Breadcrumbs trail={[["Home", "/"], ["Life at Canvas", "/life-at-canvas"], ["A Day at Canvas"]]} />
 
-      <section className="bg-cream px-6 pt-16 pb-[4.375rem] md:px-14">
+      <section className="bg-cream px-6 pt-10 pb-12 md:px-14">
         <div className="mx-auto w-full max-w-[77.5rem]">
-          <Reveal as="div" y={14} className="mb-6 eyebrow text-[#7a8290]">
+          <Reveal as="div" y={14} className="mb-6 eyebrow text-[#667080]">
             A day at Canvas
           </Reveal>
           <SplitHeading
+            as="h1"
             lines={["A little glimpse", "into a big day."]}
             className="mb-7 max-w-[20ch] font-serif text-[clamp(2.3rem,5vw,4.375rem)] leading-[1.05] font-light tracking-[-0.028em] text-ink"
           />
@@ -115,7 +116,7 @@ export default function DayAtCanvasPage() {
 
       {/* The timeline: a hairline rule down the left with a coloured dot per
           step, exactly as drawn. */}
-      <section className="bg-cream px-6 pb-24 md:px-14">
+      <section className="bg-cream px-6 pb-14 md:px-14">
         <div className="mx-auto w-full max-w-[70rem]">
           <div className="grid grid-cols-[2.5rem_1fr] md:grid-cols-[4.75rem_1fr]">
             {STEPS.map((s, i) => (

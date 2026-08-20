@@ -7,10 +7,10 @@ import LazyMap, { MAP_DIRECTIONS_URL } from "@/components/page/LazyMap";
 
 export default function Contact() {
   return (
-    <section id="contact" className="bg-cream py-24 md:py-[6.5rem]">
+    <section id="contact" className="bg-cream py-14 md:py-[4.5rem]">
       <div className="shell grid items-center gap-12 lg:grid-cols-[0.85fr_1.15fr] lg:gap-14">
         <div>
-          <Reveal as="div" className="mb-5 eyebrow text-[#7a8290]">
+          <Reveal as="div" className="mb-5 eyebrow text-[#667080]">
             Find us
           </Reveal>
 
@@ -35,13 +35,13 @@ export default function Contact() {
             <div className="mb-7 grid gap-2.5">
               <a
                 href="tel:+917737665414"
-                className="w-fit font-sans text-[1rem] font-medium text-plum transition-colors hover:text-rust"
+                className="w-fit font-sans text-[1rem] font-medium text-plum transition-colors hover:text-plum-deep"
               >
                 +91 77376 65414
               </a>
               <a
                 href="mailto:canvas.jodhpur@gmail.com"
-                className="w-fit font-sans text-[1rem] font-medium text-plum transition-colors hover:text-rust"
+                className="w-fit font-sans text-[1rem] font-medium text-plum transition-colors hover:text-plum-deep"
               >
                 canvas.jodhpur@gmail.com
               </a>

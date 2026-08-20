@@ -68,7 +68,7 @@ export default function ProgrammesPage() {
         </div>
       </Section>
 
-      <section className="bg-cream px-6 pb-20 md:px-14">
+      <section className="bg-cream px-6 pb-12 md:px-14">
         <div className="mx-auto grid w-full max-w-[77.5rem] gap-5 md:grid-cols-2">
           <Reveal>
             <div className="h-full rounded-2xl border border-line-warm bg-sand px-10 py-9">

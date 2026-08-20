@@ -13,13 +13,13 @@ const EASE = [0.16, 1, 0.3, 1] as const;
  * will fill, and roll into Past Events once the date passes.
  */
 const EVENTS = [
-  { day: "00", weekday: "Mon", tone: "bg-plum", weekdayInk: "text-gold" },
-  { day: "00", weekday: "Tue", tone: "bg-rust", weekdayInk: "text-cream" },
+  { day: "00", weekday: "Mon", tone: "bg-plum", weekdayInk: "text-gold-soft" },
+  { day: "00", weekday: "Tue", tone: "bg-plum", weekdayInk: "text-cream" },
 ];
 
 export default function Events() {
   return (
-    <section id="parents" className="bg-sand py-24 md:py-[6.25rem]">
+    <section id="parents" className="bg-sand py-14 md:py-[4.5rem]">
       <div className="shell">
         <div className="mb-10 flex flex-wrap items-end gap-8">
           <SplitHeading

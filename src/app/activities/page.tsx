@@ -73,7 +73,7 @@ export default function ActivitiesPage() {
         className="pt-16"
       />
 
-      <section className="bg-cream px-6 py-20 md:px-14 md:py-20">
+      <section className="bg-cream px-6 py-12 md:px-14 md:py-14">
         <div className="mx-auto grid w-full max-w-[77.5rem] gap-0.5 overflow-hidden rounded-2xl border border-line-warm bg-line-warm">
           {ROWS.map((r, i) => (
             <Reveal key={r.title} delay={i * 0.04}>

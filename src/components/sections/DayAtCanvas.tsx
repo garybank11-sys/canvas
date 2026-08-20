@@ -22,7 +22,7 @@ const STEPS: {
     body: "Warm welcomes and familiar routines help children transition into their day.",
     photo: "hp-9",
     rule: "bg-peach",
-    ink: "text-rust",
+    ink: "text-plum",
   },
   {
     n: "02",
@@ -38,7 +38,7 @@ const STEPS: {
     body: "Stories, phonics and conversation build early communication.",
     photo: "hp-11",
     rule: "bg-green",
-    ink: "text-[#2f8577]",
+    ink: "text-[#26705f]",
   },
   {
     n: "04",
@@ -54,7 +54,7 @@ const STEPS: {
     body: "Art, music, imagination and play give children different ways to express themselves.",
     photo: "hp-13",
     rule: "bg-peach",
-    ink: "text-rust",
+    ink: "text-plum",
   },
   {
     n: "06",
@@ -106,33 +106,55 @@ export default function DayAtCanvas() {
   const [distance, setDistance] = useState(0);
   const [pinned, setPinned] = useState(false);
 
+  // Decide whether to pin. Media queries only — this runs before the pinned
+  // branch exists, so it must not try to measure the rail.
   useEffect(() => {
     const wide = window.matchMedia("(min-width: 1024px)");
     const reduced = window.matchMedia("(prefers-reduced-motion: reduce)");
 
+    const decide = () => setPinned(wide.matches && !reduced.matches);
+
+    decide();
+    wide.addEventListener("change", decide);
+    reduced.addEventListener("change", decide);
+    return () => {
+      wide.removeEventListener("change", decide);
+      reduced.removeEventListener("change", decide);
+    };
+  }, []);
+
+  // Measure the rail *after* the pinned branch has mounted, so track.current
+  // is live. Keyed on `pinned` — measuring in the effect above always read a
+  // null ref on first run, left distance at 0, and pinned the section with no
+  // scroll length: the rail never moved and the last two cards stayed clipped
+  // behind overflow-hidden with no way to reach them.
+  useEffect(() => {
+    if (!pinned) {
+      setDistance(0);
+      return;
+    }
+
+    const rail = track.current;
+    if (!rail) return;
+
     const measure = () => {
-      const on = wide.matches && !reduced.matches;
-      setPinned(on);
-      if (!on || !track.current) {
-        setDistance(0);
-        return;
-      }
       // How far the rail has to travel for its last card to reach the
       // right edge, plus the section's own gutter.
-      const overflow = track.current.scrollWidth - window.innerWidth;
+      const overflow = rail.scrollWidth - window.innerWidth;
       setDistance(Math.max(0, overflow + 56));
     };
 
     measure();
     window.addEventListener("resize", measure);
-    wide.addEventListener("change", measure);
-    reduced.addEventListener("change", measure);
+    // Web fonts and the card images settle after first paint and change the
+    // rail's width, so re-measure whenever it actually resizes.
+    const observer = new ResizeObserver(measure);
+    observer.observe(rail);
     return () => {
       window.removeEventListener("resize", measure);
-      wide.removeEventListener("change", measure);
-      reduced.removeEventListener("change", measure);
+      observer.disconnect();
     };
-  }, []);
+  }, [pinned]);
 
   const { scrollYProgress } = useScroll({
     target: section,
@@ -147,7 +169,7 @@ export default function DayAtCanvas() {
 
   const header = (
     <div className="shell mb-[2.875rem]">
-      <Reveal as="div" className="mb-5 eyebrow text-[#7a8290]">
+      <Reveal as="div" className="mb-5 eyebrow text-[#667080]">
         A day at Canvas
       </Reveal>
       <div className="flex flex-wrap items-end gap-8">
@@ -173,7 +195,7 @@ export default function DayAtCanvas() {
 
   if (!pinned) {
     return (
-      <section id="life" className="overflow-hidden bg-cream py-24 md:py-[6.5rem]">
+      <section id="life" className="overflow-hidden bg-cream py-14 md:py-[4.5rem]">
         {/* Keep the scroll target mounted in this branch too, so useScroll
             always has a live ref and never warns about a missing one. */}
         <div ref={section} className="relative">
